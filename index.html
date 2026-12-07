@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&display=swap" rel="stylesheet">
+<title>Madrid Classical &amp; Stage</title>
+<style>
+:root{--bg:#f4f1ea;--panel:#fffdf8;--fg:#1f1d1a;--muted:#686258;--line:#e0d9ca;--ok:#2f7d4f;--gold:#9c3d22;--gold2:#c98a4b;--acc:#7a1f2b;--serif:"Cormorant Garamond",Garamond,Georgia,serif}
+@media (prefers-color-scheme:dark){:root{--bg:#1b1917;--panel:#25221e;--fg:#f0ebe1;--muted:#ada493;--line:#3d372e;--ok:#5fbf86;--gold:#e0845c;--gold2:#a8663a;--acc:#d27b86}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--fg);font:15px/1.45 system-ui,-apple-system,"Segoe UI",sans-serif}
+.wrap{max-width:1000px;margin:0 auto;padding:24px 16px 48px;display:flex;flex-direction:column;gap:20px}
+h1{font:600 38px/1.1 var(--serif);margin:0;letter-spacing:.3px;padding-right:96px}
+.hdr{position:relative;border-radius:4px;padding:26px 30px 20px;background:var(--panel);border:1px solid var(--gold);box-shadow:inset 0 0 0 5px var(--panel),inset 0 0 0 6px var(--gold2)}
+.hdr .corner{position:absolute;width:46px;height:46px;color:var(--gold);pointer-events:none;z-index:1}
+.hdr .corner.tl{top:6px;left:6px}.hdr .corner.tr{top:6px;right:6px;transform:scaleX(-1)}.hdr .corner.bl{bottom:6px;left:6px;transform:scaleY(-1)}.hdr .corner.br{bottom:6px;right:6px;transform:scale(-1,-1)}
+.flourish{display:block;width:min(360px,80%);height:22px;margin:12px 0 0;color:var(--gold);position:relative;z-index:1}
+.lang{position:absolute;top:22px;right:58px;z-index:2;display:flex;border:1px solid var(--gold2);border-radius:999px;overflow:hidden}
+.lang button{border:0;background:transparent;color:var(--muted);font:600 12px/1 system-ui,sans-serif;padding:6px 10px;cursor:pointer;letter-spacing:.5px}
+.lang button[aria-pressed="true"]{background:var(--gold);color:var(--panel)}
+.lede{color:var(--muted);margin:6px 0 0}.lede b{color:var(--fg);font-weight:600}
+.tiles{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:12px}
+.card{background:var(--panel);border:1px solid var(--line);border-top:2px solid var(--gold2);border-radius:4px;padding:16px;min-width:0}
+.card h3{margin:0 0 4px;font-size:13px;color:var(--muted);font-weight:500}
+.big{font:600 36px/1.1 var(--serif);color:var(--gold);font-variant-numeric:tabular-nums}
+.sub{font-size:13px;color:var(--muted)}
+h2{font:600 26px/1.2 var(--serif);margin:0 0 10px}
+.filters{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:12px}
+select{flex:1 1 140px;min-width:0;padding:8px;border:1px solid var(--line);border-radius:8px;background:var(--panel);color:var(--fg);font:inherit}
+.tw{overflow-x:auto}
+table{width:100%;border-collapse:collapse}
+th{text-align:left;font-size:13px;color:var(--muted);font-weight:500;padding:6px 8px;border-bottom:1px solid var(--line);white-space:nowrap}
+td{padding:8px;border-bottom:1px solid var(--line);vertical-align:top}
+td.d{white-space:nowrap;font-variant-numeric:tabular-nums}
+.t{font-weight:600}.t a{color:inherit}
+.p,.n{font-size:13px;color:var(--muted);margin-top:2px}
+.so{display:inline-block;font-size:11px;font-weight:600;color:var(--acc);border:1px solid currentColor;border-radius:999px;padding:0 6px;margin-left:6px;vertical-align:1px;white-space:nowrap}
+.pill{display:inline-block;font-size:12px;padding:1px 8px;border-radius:999px;border:1px solid var(--gold2);white-space:nowrap}
+tr.today td{background:color-mix(in srgb,var(--ok) 9%,transparent)}
+.note{font-size:13px;color:var(--muted);margin:10px 0 0}
+@media (max-width:620px){.cat{display:none}}
+@media (max-width:520px){h1{font-size:28px}.hdr{padding:24px 20px 18px}.lang{top:14px;right:14px}}
+.musicbar{display:none}
+@media (min-width:1300px){
+.musicbar{display:flex;position:fixed;top:0;bottom:0;color:var(--gold)!important;width:calc((100vw - 1000px)/2 - 30px);max-width:200px;flex-direction:column;justify-content:space-around;align-items:center;padding:30px 0;opacity:.42;pointer-events:none}
+.musicbar.left{left:max(20px,calc((100vw - 1000px)/2 - 230px))}
+.musicbar.right{right:max(20px,calc((100vw - 1000px)/2 - 230px))}
+.musicbar .mi svg{display:block;width:100%;max-height:16vh}
+.musicbar .mi.sc{width:70px}
+.musicbar .mi.sc svg{max-height:4vh}
+.musicbar .mi{width:110px;display:flex;justify-content:center}
+}
+</style>
+</head>
+<body>
+<div class="musicbar left" aria-hidden="true"><div class="mi"><svg viewBox="0 0 90 170" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M45 165c-30 0-38-38-28-66 8-22 20-30 28-30s20 8 28 30c10 28 2 66-28 66z"/><path d="M40 70V22h10v48"/><path d="M40 22 26 6h8l16 16"/><circle cx="45" cy="112" r="10"/><path d="M45 102v20M35 112h20M38 105l14 14M52 105l-14 14" stroke-width=".9"/><path d="M36 150h18" /><path d="M43 24v126M47 24v126" stroke-width=".7"/><path d="M28 10l-4 2M31 13l-4 2M34 16l-4 2" /></svg></div><div class="mi sc"><svg viewBox="0 0 120 34" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M60 17c-10-14-26-14-32-4s-18 10-20 2 6-12 10-6"/><path d="M60 17c10 14 26 14 32 4s18-10 20-2-6 12-10 6"/><path d="M54 17h12" stroke-width="1"/><circle cx="60" cy="17" r="2.5" fill="currentColor"/></svg></div><div class="mi"><svg viewBox="0 0 110 150" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M14 138V10h20c4 34 22 68 54 96 10 9 8 32-6 32z"/><path d="M14 120h70" /><path d="M14 138h68"/><path d="M20 120v18M26 120v18M32 120v18M38 120v18M44 120v18M50 120v18M56 120v18M62 120v18M68 120v18M74 120v18" stroke-width=".8"/><path d="M22 118 24 16M30 118 30 22M38 118l2-80M46 118l6-62M54 118l10-44" stroke-width=".7"/><circle cx="48" cy="92" r="7"/><path d="M14 138l-6 8M80 138l4 8M14 138v8" /></svg></div><div class="mi sc"><svg viewBox="0 0 120 34" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M60 17c-10-14-26-14-32-4s-18 10-20 2 6-12 10-6"/><path d="M60 17c10 14 26 14 32 4s18-10 20-2-6 12-10 6"/><path d="M54 17h12" stroke-width="1"/><circle cx="60" cy="17" r="2.5" fill="currentColor"/></svg></div><div class="mi"><svg viewBox="0 0 180 80" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M6 24h4M10 20v8"/><path d="M10 24h120"/><path d="M130 20l40-14v36l-40-14"/><path d="M30 34h96c8 0 8-10 0-10" /><path d="M30 34c-8 0-8-10 0-10"/><circle cx="80" cy="24" r="4"/><path d="M44 36h70v24l-12-6-11 6-12-6-11 6-12-6-12 6z"/><path d="M50 44l4 6 4-6M66 42l4 8 4-8M84 44l4 6 4-6" stroke-width=".9"/><path d="M44 60v6M56 60v6M68 60v6M80 60v6M92 60v6M104 60v6M114 60v6" stroke-width=".8"/></svg></div><div class="mi sc"><svg viewBox="0 0 120 34" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M60 17c-10-14-26-14-32-4s-18 10-20 2 6-12 10-6"/><path d="M60 17c10 14 26 14 32 4s18-10 20-2-6 12-10 6"/><path d="M54 17h12" stroke-width="1"/><circle cx="60" cy="17" r="2.5" fill="currentColor"/></svg></div><div class="mi"><svg viewBox="0 0 120 70" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 14h112M4 24h112M4 34h112M4 44h112M4 54h112" stroke-width="1.2"/><path d="M14 10c-6 10 8 14 4 24s-12 6-8 0 10-4 10 6-4 20-8 22" stroke-width="2"/><ellipse cx="44" cy="44" rx="5" ry="3.6" fill="currentColor" transform="rotate(-20 44 44)"/><path d="M48.5 42V16"/><ellipse cx="66" cy="34" rx="5" ry="3.6" fill="currentColor" transform="rotate(-20 66 34)"/><path d="M70.5 32V10"/><path d="M48.5 16l22-6" stroke-width="4"/><ellipse cx="92" cy="29" rx="5" ry="3.6" fill="currentColor" transform="rotate(-20 92 29)"/><path d="M96.5 27V6c3 4 8 6 8 13"/></svg></div></div><div class="musicbar right" aria-hidden="true"><div class="mi"><svg viewBox="0 0 140 130" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M6 120h128M10 128h120"/><path d="M10 60h10v46l-5 10-5-10z"/><path d="M13 93.0h4" stroke-width="1"/><path d="M24 44h10v62l-5 10-5-10z"/><path d="M27 85.80000000000001h4" stroke-width="1"/><path d="M38 28h10v78l-5 10-5-10z"/><path d="M41 78.6h4" stroke-width="1"/><path d="M52 12h10v94l-5 10-5-10z"/><path d="M55 71.4h4" stroke-width="1"/><path d="M66 2h10v104l-5 10-5-10z"/><path d="M69 66.9h4" stroke-width="1"/><path d="M80 12h10v94l-5 10-5-10z"/><path d="M83 71.4h4" stroke-width="1"/><path d="M94 28h10v78l-5 10-5-10z"/><path d="M97 78.6h4" stroke-width="1"/><path d="M108 44h10v62l-5 10-5-10z"/><path d="M111 85.80000000000001h4" stroke-width="1"/><path d="M122 60h10v46l-5 10-5-10z"/><path d="M125 93.0h4" stroke-width="1"/><path d="M8 120c0-70 124-70 124 0" stroke-width="1.2" stroke-dasharray="2 4"/></svg></div><div class="mi sc"><svg viewBox="0 0 120 34" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M60 17c-10-14-26-14-32-4s-18 10-20 2 6-12 10-6"/><path d="M60 17c10 14 26 14 32 4s18-10 20-2-6 12-10 6"/><path d="M54 17h12" stroke-width="1"/><circle cx="60" cy="17" r="2.5" fill="currentColor"/></svg></div><div class="mi"><svg viewBox="0 0 80 210" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M40 72c-6 0-9 4-14 12-6 9-12 12-12 24 0 8 6 12 6 16s-10 8-10 26c0 22 14 30 30 30s30-8 30-30c0-18-10-22-10-26s6-8 6-16c0-12-6-15-12-24-5-8-8-12-14-12z"/><path d="M36 72V20h8v52"/><path d="M36 20c-2-6 0-14 6-14s6 6 2 8-4-3-1-3"/><path d="M36 30h8M36 40h8M36 50h8M36 60h8" stroke-width=".9"/><path d="M26 118c-4 4-4 12 0 16M54 118c4 4 4 12 0 16"/><path d="M32 165h16M38 74v94M42 74v94" stroke-width=".7"/><path d="M40 180v24"/></svg></div><div class="mi sc"><svg viewBox="0 0 120 34" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M60 17c-10-14-26-14-32-4s-18 10-20 2 6-12 10-6"/><path d="M60 17c10 14 26 14 32 4s18-10 20-2-6 12-10 6"/><path d="M54 17h12" stroke-width="1"/><circle cx="60" cy="17" r="2.5" fill="currentColor"/></svg></div><div class="mi"><svg viewBox="0 0 40 180" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M14 8h12l1 22v108l6 30H7l6-30V30z"/><path d="M13 22h14M16 34h8v4h-8z"/><circle cx="20" cy="54" r="2.4"/><circle cx="20" cy="68" r="2.4"/><circle cx="20" cy="82" r="2.4"/><circle cx="20" cy="102" r="2.4"/><circle cx="20" cy="116" r="2.4"/><circle cx="20" cy="130" r="2.2"/><path d="M12 138h16"/></svg></div><div class="mi sc"><svg viewBox="0 0 120 34" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M60 17c-10-14-26-14-32-4s-18 10-20 2 6-12 10-6"/><path d="M60 17c10 14 26 14 32 4s18-10 20-2-6 12-10 6"/><path d="M54 17h12" stroke-width="1"/><circle cx="60" cy="17" r="2.5" fill="currentColor"/></svg></div><div class="mi"><svg viewBox="0 0 180 80" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M6 24h4M10 20v8"/><path d="M10 24h120"/><path d="M130 20l40-14v36l-40-14"/><path d="M30 34h96c8 0 8-10 0-10" /><path d="M30 34c-8 0-8-10 0-10"/><circle cx="80" cy="24" r="4"/><path d="M44 36h70v24l-12-6-11 6-12-6-11 6-12-6-12 6z"/><path d="M50 44l4 6 4-6M66 42l4 8 4-8M84 44l4 6 4-6" stroke-width=".9"/><path d="M44 60v6M56 60v6M68 60v6M80 60v6M92 60v6M104 60v6M114 60v6" stroke-width=".8"/></svg></div></div>
+<div class="wrap">
+  <header class="hdr">
+    <svg class="corner tl" viewBox="0 0 46 46" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" aria-hidden="true"><path d="M2 44V14C2 7 7 2 14 2h30"/><path d="M8 40V18c0-6 4-10 10-10h22"/><path d="M14 14c6-2 10 2 8 6s-8 3-7-1 5-4 6 0"/><circle cx="8" cy="8" r="2" fill="currentColor"/></svg><svg class="corner tr" viewBox="0 0 46 46" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" aria-hidden="true"><path d="M2 44V14C2 7 7 2 14 2h30"/><path d="M8 40V18c0-6 4-10 10-10h22"/><path d="M14 14c6-2 10 2 8 6s-8 3-7-1 5-4 6 0"/><circle cx="8" cy="8" r="2" fill="currentColor"/></svg><svg class="corner bl" viewBox="0 0 46 46" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" aria-hidden="true"><path d="M2 44V14C2 7 7 2 14 2h30"/><path d="M8 40V18c0-6 4-10 10-10h22"/><path d="M14 14c6-2 10 2 8 6s-8 3-7-1 5-4 6 0"/><circle cx="8" cy="8" r="2" fill="currentColor"/></svg><svg class="corner br" viewBox="0 0 46 46" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" aria-hidden="true"><path d="M2 44V14C2 7 7 2 14 2h30"/><path d="M8 40V18c0-6 4-10 10-10h22"/><path d="M14 14c6-2 10 2 8 6s-8 3-7-1 5-4 6 0"/><circle cx="8" cy="8" r="2" fill="currentColor"/></svg>
+    <div class="lang" role="group" aria-label="Language / Idioma"><button type="button" data-l="en">EN</button><button type="button" data-l="es">ES</button></div>
+    <h1 data-i="h1">Madrid Classical &amp; Stage</h1>
+    <p class="lede" id="lede"></p>
+    <svg class="flourish" viewBox="0 0 360 22" fill="none" stroke="currentColor" stroke-width="1.3" stroke-linecap="round" aria-hidden="true"><path d="M180 11c-14-12-30-12-40-2s-22 8-28 0-18-6-26 2-30 2-40 0H8"/><path d="M180 11c14-12 30-12 40-2s22 8 28 0 18-6 26 2 30 2 40 0h38"/><path d="M180 11c-8 8-16 8-20 2s2-10 6-6M180 11c8 8 16 8 20 2s-2-10-6-6"/><path d="M174 11l6-6 6 6-6 6z" fill="currentColor"/><circle cx="6" cy="11" r="2" fill="currentColor"/><circle cx="354" cy="11" r="2" fill="currentColor"/></svg>
+  </header>
+  <section class="tiles">
+    <div class="card"><h3 data-i="t7h"></h3><div class="big" id="t7">—</div><div class="sub" data-i="t7s"></div></div>
+    <div class="card"><h3 data-i="tth"></h3><div class="big" id="tt">—</div><div class="sub" data-i="tts"></div></div>
+    <div class="card"><h3 data-i="tuh"></h3><div class="big" id="tu">—</div><div class="sub" data-i="tus"></div></div>
+    <div class="card"><h3 data-i="toh"></h3><div class="big" id="to">—</div><div class="sub" data-i="tos"></div></div>
+  </section>
+  <section class="card">
+    <h2 data-i="list"></h2>
+    <div class="filters">
+      <select id="fw"><option value="7"></option><option value="30"></option><option value="all" selected></option></select>
+      <select id="fc"><option value=""></option><option value="orchestral"></option><option value="chamber"></option><option value="choral"></option><option value="opera"></option><option value="zarzuela"></option><option value="ballet"></option><option value="flamenco"></option><option value="theatre"></option><option value="theatre_en"></option></select>
+      <select id="fv"><option value=""></option></select>
+      <select id="fg"><option value=""></option></select>
+    </div>
+    <div class="tw"><table>
+      <thead><tr><th data-i="thd"></th><th data-i="tht"></th><th data-i="thc"></th><th data-i="thv"></th><th class="cat" data-i="thy"></th></tr></thead>
+      <tbody id="list"><tr><td colspan="5" class="n">…</td></tr></tbody>
+    </table></div>
+    <p class="note" id="foot"></p>
+  </section>
+</div>
+<script>
+const TZ='Europe/Madrid';
+const today=new Date().toLocaleDateString('en-CA',{timeZone:TZ});
+const addDays=(iso,n)=>{const d=new Date(iso+'T00:00:00Z');d.setUTCDate(d.getUTCDate()+n);return d.toISOString().slice(0,10)};
+const P=s=>new Date(s+'T00:00:00Z');
+const T={
+ en:{h1:'Madrid Classical & Stage',
+  lede:(a,b)=>`There are <b>${a}</b> single performances in the next 7 days and <b>${b}</b> productions on stage now – classical music, opera and zarzuela, ballet and flamenco, and theatre in Spanish and English, for the next three months.`,
+  t7h:'Next 7 days',t7s:'single performances',tth:'Today',tts:'single performances today',tuh:'Upcoming',tus:'single performances listed',toh:'On stage now',tos:'productions in their run',
+  list:'Listings',w7:'Next 7 days',w30:'Next 30 days',wall:'Everything upcoming',call:'All types',vall:'All venues',gall:'All companies & ensembles',none:' – none listed',
+  cat:{orchestral:'Orchestral',chamber:'Chamber & recitals',choral:'Choral',opera:'Opera',zarzuela:'Zarzuela',ballet:'Ballet',flamenco:'Flamenco & Spanish dance',theatre:'Theatre (Spanish)',theatre_en:'Theatre in English'},
+  thd:'Date',tht:'Time',thc:'Event',thv:'Venue',thy:'Type',tbc:'TBC',various:'various',so:'Sold out',
+  empty:'Nothing matches these filters.',err:'Could not load the listings.',
+  foot:'Each listing links to its page on the venue’s or promoter’s site, or to the venue’s programme where there is no individual page. Listings are refreshed weekly. Times marked TBC were not published at the last refresh. Always confirm times and availability with the venue before you go.',
+  loc:'en-GB'},
+ es:{h1:'Madrid Clásica y Escena',
+  lede:(a,b)=>`En los próximos 7 días hay <b>${a}</b> funciones sueltas y <b>${b}</b> producciones en cartel: música clásica, ópera y zarzuela, ballet y flamenco, y teatro en español e inglés, para los próximos tres meses.`,
+  t7h:'Próximos 7 días',t7s:'funciones sueltas',tth:'Hoy',tts:'funciones sueltas hoy',tuh:'Próximamente',tus:'funciones sueltas',toh:'En cartel',tos:'producciones en temporada',
+  list:'Programación',w7:'Próximos 7 días',w30:'Próximos 30 días',wall:'Todo lo próximo',call:'Todos los géneros',vall:'Todos los espacios',gall:'Todas las compañías y conjuntos',none:' – nada',
+  cat:{orchestral:'Sinfónico',chamber:'Cámara y recitales',choral:'Coral',opera:'Ópera',zarzuela:'Zarzuela',ballet:'Ballet',flamenco:'Flamenco y danza española',theatre:'Teatro en español',theatre_en:'Teatro en inglés'},
+  thd:'Fecha',tht:'Hora',thc:'Espectáculo',thv:'Espacio',thy:'Género',tbc:'por conf.',various:'varias',so:'Agotado',
+  empty:'Nada coincide con estos filtros.',err:'No se pudo cargar la programación.',
+  foot:'Cada entrada enlaza con su página en la web del teatro o del promotor, o con la programación del espacio cuando no hay página propia. La programación se actualiza cada semana. «Por conf.» indica que la hora no estaba publicada en la última actualización. Confirma siempre horarios y disponibilidad con el teatro antes de ir.',
+  loc:'es-ES'}};
+const GROUPS=[
+ ["Orquesta Nacional de España / OCNE",/ocne|orquesta nacional de españa|orquesta y coro nacionales/i],
+ ["Orquesta y Coro de la Comunidad de Madrid",/comunidad de madrid/i],
+ ["Orquesta y Coro RTVE",/rtve/i],
+ ["Ibermúsica",/ibermúsica/i],
+ ["Compañía Nacional de Danza",/compañía nacional de danza/i],
+ ["Ballet Español de la Comunidad de Madrid",/ballet español de la comunidad/i],
+ ["Compañía Nacional de Teatro Clásico",/cntc|teatro clásico|teatro de la comedia/i],
+ ["The Madrid Players",/madrid players/i]];
+const inGroup=(r,g)=>g[1].test(r.performers||'')||g[1].test(r.title||'')||g[1].test(r.venue||'');
+const $=id=>document.getElementById(id);
+let data=[],L='en';
+try{const s=localStorage.getItem('lang');if(s==='en'||s==='es')L=s;else if(/^es/i.test(navigator.language||''))L='es'}catch(e){if(/^es/i.test(navigator.language||''))L='es'}
+const fDay=s=>P(s).toLocaleDateString(T[L].loc,{weekday:'short',day:'numeric',month:'short',timeZone:'UTC'});
+const fShort=s=>P(s).toLocaleDateString(T[L].loc,{day:'numeric',month:'short',timeZone:'UTC'});
+function applyLang(){
+  const t=T[L];document.documentElement.lang=L;document.title=t.h1;
+  document.querySelectorAll('[data-i]').forEach(e=>e.textContent=t[e.dataset.i]);
+  document.querySelectorAll('.lang button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.l===L));
+  const fw=$('fw').options;fw[0].text=t.w7;fw[1].text=t.w30;fw[2].text=t.wall;
+  const fc=$('fc').options;fc[0].text=t.call;for(let i=1;i<fc.length;i++)fc[i].text=t.cat[fc[i].value];
+  $('fv').options[0].text=t.vall;$('fg').options[0].text=t.gall;
+  $('fw').setAttribute('aria-label',t.thd);$('fc').setAttribute('aria-label',t.thy);$('fv').setAttribute('aria-label',t.thv);$('fg').setAttribute('aria-label',t.gall);
+  $('foot').textContent=t.foot;
+  if(data.length){counts();groupOpts()}
+  draw();
+}
+function counts(){
+  const n7=data.filter(r=>r.kind==='concert'&&r.date>=today&&r.date<=addDays(today,6)).length;
+  const op=data.filter(r=>r.kind==='run'&&r.date<=today&&r.end_date>=today).length;
+  $('t7').textContent=n7;$('to').textContent=op;
+  $('tt').textContent=data.filter(r=>r.kind==='concert'&&r.date===today).length;
+  $('tu').textContent=data.filter(r=>r.kind==='concert'&&r.date>=today).length;
+  $('lede').innerHTML=T[L].lede(n7,op);
+}
+function groupOpts(){
+  const sel=$('fg'),cur=sel.value;while(sel.options.length>1)sel.remove(1);
+  const up=data.filter(r=>(r.end_date||r.date)>=today);
+  GROUPS.forEach(g=>{const n=up.filter(r=>inGroup(r,g)).length;const o=new Option(g[0]+(n?` (${n})`:T[L].none),g[0]);if(!n)o.disabled=true;sel.append(o)});
+  sel.value=cur;
+}
+function draw(){
+  if(!data.length)return;
+  const t=T[L],w=$('fw').value,c=$('fc').value,v=$('fv').value,gn=$('fg').value,g=GROUPS.find(x=>x[0]===gn);
+  const end=w==='all'?'9999-12-31':addDays(today,+w-1);
+  const rows=data.filter(r=>{const last=r.end_date||r.date;return last>=today&&r.date<=end&&(!c||r.category===c)&&(!v||r.venue===v)&&(!g||inGroup(r,g))})
+    .sort((a,b)=>{const ad=a.kind==='run'&&a.date<today?today:a.date,bd=b.kind==='run'&&b.date<today?today:b.date;return ad<bd?-1:ad>bd?1:(a.time||'').localeCompare(b.time||'')});
+  const tb=$('list');tb.replaceChildren();
+  if(!rows.length){const tr=document.createElement('tr'),td=document.createElement('td');td.colSpan=5;td.className='n';td.textContent=t.empty;tr.append(td);tb.append(tr);return}
+  for(const r of rows){
+    const tr=document.createElement('tr');if(r.kind==='concert'&&r.date===today)tr.className='today';
+    const cell=(cls,txt)=>{const td=document.createElement('td');if(cls)td.className=cls;if(txt!=null)td.textContent=txt;tr.append(td);return td};
+    cell('d',r.kind==='run'?fShort(r.date)+' – '+fShort(r.end_date):fDay(r.date));
+    cell('d',!r.time?t.tbc:r.time==='various'?t.various:r.time);
+    const td=cell('');const ti=document.createElement('div');ti.className='t';
+    if(/^https:\/\//.test(r.url||'')){const a=document.createElement('a');a.href=r.url;a.target='_blank';a.rel='noopener';a.textContent=r.title;ti.append(a)}else ti.textContent=r.title;
+    if(r.status==='sold_out'){const s=document.createElement('span');s.className='so';s.textContent=t.so;ti.append(s)}
+    td.append(ti);
+    const note=L==='es'?(r.note_es||r.note):r.note;
+    for(const [txt,cls] of [[r.performers,'p'],[r.programme,'p'],[note,'n']]) if(txt){const d=document.createElement('div');d.className=cls;d.textContent=txt;td.append(d)}
+    cell('',r.venue);
+    const ct=cell('cat');const p=document.createElement('span');p.className='pill';p.textContent=t.cat[r.category]||r.category;ct.append(p);
+    tb.append(tr);
+  }
+}
+document.querySelectorAll('.lang button').forEach(b=>b.addEventListener('click',()=>{L=b.dataset.l;try{localStorage.setItem('lang',L)}catch(e){}applyLang()}));
+['fw','fc','fv','fg'].forEach(id=>$(id).addEventListener('change',draw));
+applyLang();
+fetch('events.json',{cache:'no-cache'}).then(r=>r.json()).then(d=>{
+  data=d;
+  [...new Set(d.map(r=>r.venue))].sort((a,b)=>a.localeCompare(b,'es')).forEach(v=>$('fv').append(new Option(v,v)));
+  counts();groupOpts();draw();
+}).catch(()=>{const tb=$('list');tb.innerHTML='';const tr=document.createElement('tr'),td=document.createElement('td');td.colSpan=5;td.className='n';td.textContent=T[L].err;tr.append(td);tb.append(tr)});
+</script>
+</body>
+</html>
