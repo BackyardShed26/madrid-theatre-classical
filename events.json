@@ -45,7 +45,7 @@
   "note": "Baroque musical theatre · Sala Principal",
   "note_es": "Teatro musical barroco · Sala Principal",
   "status": "",
-  "url": "https://teatrodelazarzuela.inaem.gob.es/temporada/teatro-musical-de-camara-2026-2027/andromeda-y-perseo"
+  "url": "https://teatrodelazarzuela.inaem.gob.es/es/temporada/teatro-musical-de-camara-2026-2027/andromeda-y-perseo"
  },
  {
   "id": "2026-12-04-teatro-e-romancero-gitano",
@@ -78,22 +78,6 @@
   "note_es": "",
   "status": "",
   "url": "https://www.cdcm.madrid/teatroscanal/espectaculo/jean-paul-sartre-direccion-ainhoa-amestoy"
- },
- {
-  "id": "2026-12-09-auditori-orcam-tiempo-de-camara-2-esencias-de-vil",
-  "date": "2026-12-09",
-  "end_date": null,
-  "kind": "concert",
-  "time": "19:30",
-  "venue": "Auditorio Nacional – Sala de Cámara",
-  "category": "choral",
-  "title": "ORCAM Tiempo de Cámara 2: Esencias de Villancicos",
-  "performers": "Coro de la Comunidad de Madrid; Javier Carmena",
-  "programme": "",
-  "note": "",
-  "note_es": "",
-  "status": "",
-  "url": "https://auditorionacional.inaem.gob.es/es/programacion/orcam-tiempo-de-camara"
  },
  {
   "id": "2026-12-09-teatro-r-flamenco-real-gema-moneo-gabriel-de-la-t",
@@ -205,7 +189,7 @@
   "note": "Amateur company · in English",
   "note_es": "Compañía amateur · en inglés",
   "status": "",
-  "url": "https://www.tomaticket.es/en-es/tickets-cinderella-madrid"
+  "url": "https://www.madridplayers.org/"
  },
  {
   "id": "2026-12-11-auditori-ocne-sinfonico-09",
@@ -237,7 +221,7 @@
   "note": "Spanish dance",
   "note_es": "Danza española",
   "status": "",
-  "url": "https://teatrodelazarzuela.inaem.gob.es/"
+  "url": "https://teatrodelazarzuela.inaem.gob.es/es/temporada/danza-2026-2027/les-ballets-espagnols-de-la-argentina"
  },
  {
   "id": "2026-12-12-auditori-ciem-f-m-torroba-concierto-de-navidad-20",
@@ -269,7 +253,7 @@
   "note": "Amateur company · in English",
   "note_es": "Compañía amateur · en inglés",
   "status": "",
-  "url": "https://www.tomaticket.es/en-es/tickets-cinderella-madrid"
+  "url": "https://www.madridplayers.org/"
  },
  {
   "id": "2026-12-12-auditori-ocne-sinfonico-09",
@@ -286,6 +270,22 @@
   "note_es": "",
   "status": "",
   "url": "https://auditorionacional.inaem.gob.es/es/programacion/ocne-sinfonico-09-1"
+ },
+ {
+  "id": "2026-12-12-teatro-l-el-cascanueces-the-nutcracker",
+  "date": "2026-12-12",
+  "end_date": "2027-01-25",
+  "kind": "run",
+  "time": "various",
+  "venue": "Teatro Lope de Vega",
+  "category": "ballet",
+  "title": "El Cascanueces (The Nutcracker)",
+  "performers": "Ballet de Kiev",
+  "programme": "Tchaikovsky",
+  "note": "12 Dec · 12:00; 13 Dec · 11:00; 2 Jan · 12:00; 3 Jan · 11:00; 4, 5 Jan · 12:00; 18, 25 Jan · 20:30",
+  "note_es": "12 dic. · 12:00; 13 dic. · 11:00; 2 ene. · 12:00; 3 ene. · 11:00; 4, 5 ene. · 12:00; 18, 25 ene. · 20:30",
+  "status": "",
+  "url": "https://balletdekiev.com/events/el-cascanueces-madrid-navidad/"
  },
  {
   "id": "2026-12-13-auditori-ocne-sinfonico-09",
@@ -317,7 +317,7 @@
   "note": "Amateur company · in English",
   "note_es": "Compañía amateur · en inglés",
   "status": "",
-  "url": "https://www.tomaticket.es/en-es/tickets-cinderella-madrid"
+  "url": "https://www.madridplayers.org/"
  },
  {
   "id": "2026-12-16-teatro-r-simon-boccanegra",
@@ -334,6 +334,22 @@
   "note_es": "16, 19, 20, 23, 26, 27, 29, 30 dic.; 2, 3, 8, 9 ene. · 19:30 (dom. 18:00)",
   "status": "",
   "url": "https://www.teatroreal.es/es/espectaculo/simon-boccanegra"
+ },
+ {
+  "id": "2026-12-17-auditori-cndm-universo-barroco-bach-christmas-ora",
+  "date": "2026-12-17",
+  "end_date": null,
+  "kind": "concert",
+  "time": "19:30",
+  "venue": "Auditorio Nacional – Sala Sinfónica",
+  "category": "choral",
+  "title": "CNDM Universo Barroco: Bach, Christmas Oratorio",
+  "performers": "Collegium Vocale Gent; Philippe Herreweghe (conductor); Marie-Luise Werneburg, Alex Potter, Guy Cutting, Florian Störtz",
+  "programme": "J. S. Bach: Weihnachtsoratorium BWV 248",
+  "note": "Extraordinary concert",
+  "note_es": "Concierto extraordinario",
+  "status": "",
+  "url": "https://cndm.inaem.gob.es/eventos/202612"
  },
  {
   "id": "2026-12-17-teatro-r-gala-de-navidad-carmina-burana",
@@ -365,7 +381,7 @@
   "note": "",
   "note_es": "",
   "status": "",
-  "url": "https://teatrodelazarzuela.inaem.gob.es/"
+  "url": "https://teatrodelazarzuela.inaem.gob.es/es/temporada/danza-2026-2027/bailar-al-gallo-musica-y-danza-para-la-generación-del-27"
  },
  {
   "id": "2026-12-18-teatro-r-el-mesias-messiah",
@@ -509,7 +525,7 @@
   "note": "",
   "note_es": "",
   "status": "",
-  "url": "https://teatrodelazarzuela.inaem.gob.es/"
+  "url": "https://teatrodelazarzuela.inaem.gob.es/es/temporada/conciertos-2026-2027/la-zarzuela-y-sus-paladines"
  },
  {
   "id": "2027-01-05-teatro-r-concierto-de-reyes",
@@ -574,6 +590,22 @@
   "note_es": "7 ene. 19:30, 10 ene. 18:00",
   "status": "",
   "url": "https://www.teatroreal.es/es/espectaculo/fedora"
+ },
+ {
+  "id": "2027-01-09-auditori-cndm-julia-fischer-quartet-amihai-grosz",
+  "date": "2027-01-09",
+  "end_date": null,
+  "kind": "concert",
+  "time": "19:30",
+  "venue": "Auditorio Nacional – Sala de Cámara",
+  "category": "chamber",
+  "title": "CNDM: Julia Fischer Quartet & Amihai Grosz",
+  "performers": "Julia Fischer Quartet; Amihai Grosz (viola)",
+  "programme": "Mendelssohn: Quintet Op. 18 · Herrmann: Echoes · Dvořák: Quintet Op. 97",
+  "note": "Liceo de Cámara XXI",
+  "note_es": "Liceo de Cámara XXI",
+  "status": "",
+  "url": "https://cndm.inaem.gob.es/ciclo/liceo-de-camara-xxi"
  },
  {
   "id": "2027-01-10-auditori-ibermusica-philharmonia-orchestra",
@@ -736,6 +768,22 @@
   "url": "https://www.teatroreal.es/es/espectaculo/domingos-camara-iii"
  },
  {
+  "id": "2027-01-17-auditori-cndm-universo-barroco-jupiter-y-calisto",
+  "date": "2027-01-17",
+  "end_date": null,
+  "kind": "concert",
+  "time": "18:00",
+  "venue": "Auditorio Nacional – Sala Sinfónica",
+  "category": "zarzuela",
+  "title": "CNDM Universo Barroco: Júpiter y Calisto",
+  "performers": "Il Fervore; Jesús Merino (violin & direction)",
+  "programme": "G. B. Mele: Júpiter y Calisto (c. 1736)",
+  "note": "Baroque zarzuela · modern premiere",
+  "note_es": "Zarzuela barroca · estreno en tiempos modernos",
+  "status": "",
+  "url": "https://cndm.inaem.gob.es/eventos/202701"
+ },
+ {
   "id": "2027-01-19-teatro-d-homenaje-a-alfredo-kraus",
   "date": "2027-01-19",
   "end_date": null,
@@ -749,7 +797,7 @@
   "note": "Kraus centenary",
   "note_es": "Centenario de Kraus",
   "status": "",
-  "url": "https://teatrodelazarzuela.inaem.gob.es/"
+  "url": "https://teatrodelazarzuela.inaem.gob.es/es/temporada/conciertos-2026-2027/homenaje-a-alfredo-kraus"
  },
  {
   "id": "2027-01-21-auditori-ibermusica-filarmonica-della-scala",
@@ -896,6 +944,22 @@
   "url": "https://ocne.inaem.gob.es/"
  },
  {
+  "id": "2027-01-24-teatro-d-ciclo-de-lied-anna-lucia-richter-gerold",
+  "date": "2027-01-24",
+  "end_date": null,
+  "kind": "concert",
+  "time": "18:00",
+  "venue": "Teatro de la Zarzuela",
+  "category": "chamber",
+  "title": "Ciclo de Lied: Anna Lucia Richter & Gerold Huber",
+  "performers": "Anna Lucia Richter; Gerold Huber (piano)",
+  "programme": "",
+  "note": "Replaces the cancelled Adriana González / Marina Viotti recital",
+  "note_es": "Sustituye al recital cancelado de Adriana González y Marina Viotti",
+  "status": "",
+  "url": "https://teatrodelazarzuela.inaem.gob.es/es/temporada/ciclo-de-lied-2026-2027/anna-lucia-ritcher-gerold-huber"
+ },
+ {
   "id": "2027-01-27-auditori-ibermusica-deutsche-radio-philharmonie",
   "date": "2027-01-27",
   "end_date": null,
@@ -928,6 +992,86 @@
   "url": "https://www.teatroreal.es/es/espectaculo/yiyo-y-cynthia-cano"
  },
  {
+  "id": "2027-01-28-auditori-cndm-universo-barroco-exequias-para-una",
+  "date": "2027-01-28",
+  "end_date": null,
+  "kind": "concert",
+  "time": "19:30",
+  "venue": "Auditorio Nacional – Sala de Cámara",
+  "category": "choral",
+  "title": "CNDM Universo Barroco: Exequias para una reina",
+  "performers": "Delirivm Musica; Juan Portilla (flute & direction)",
+  "programme": "Charpentier: sacred works for Maria Theresa of Austria",
+  "note": "",
+  "note_es": "",
+  "status": "",
+  "url": "https://cndm.inaem.gob.es/eventos/202701"
+ },
+ {
+  "id": "2027-01-28-teatro-d-los-gavilanes",
+  "date": "2027-01-28",
+  "end_date": "2027-02-13",
+  "kind": "run",
+  "time": "various",
+  "venue": "Teatro de la Zarzuela",
+  "category": "zarzuela",
+  "title": "Los gavilanes",
+  "performers": "Jordi Bernàcer (conductor); Mario Gas (director)",
+  "programme": "Jacinto Guerrero",
+  "note": "Revival · 28 Jan – 13 Feb",
+  "note_es": "Reposición · 28 ene. – 13 feb.",
+  "status": "",
+  "url": "https://teatrodelazarzuela.inaem.gob.es/es/temporada/lirica-2026-2027/los-gavilanes"
+ },
+ {
+  "id": "2027-02-01-teatro-l-el-lago-de-los-cisnes-swan-lake",
+  "date": "2027-02-01",
+  "end_date": "2027-02-21",
+  "kind": "run",
+  "time": "various",
+  "venue": "Teatro Lope de Vega",
+  "category": "ballet",
+  "title": "El lago de los cisnes (Swan Lake)",
+  "performers": "Ballet de Kiev",
+  "programme": "Tchaikovsky",
+  "note": "1, 15 Feb · 20:30; 20 Feb · 12:00; 21 Feb · 11:00",
+  "note_es": "1, 15 feb. · 20:30; 20 feb. · 12:00; 21 feb. · 11:00",
+  "status": "",
+  "url": "https://balletdekiev.com/eventos-madrid-2026/"
+ },
+ {
+  "id": "2027-02-02-teatro-d-ciclo-de-lied-anja-mittermuller",
+  "date": "2027-02-02",
+  "end_date": null,
+  "kind": "concert",
+  "time": "19:30",
+  "venue": "Teatro de la Zarzuela",
+  "category": "chamber",
+  "title": "Ciclo de Lied: Anja Mittermüller",
+  "performers": "Anja Mittermüller (mezzo-soprano); Richard Fu (piano)",
+  "programme": "",
+  "note": "",
+  "note_es": "",
+  "status": "",
+  "url": "https://teatrodelazarzuela.inaem.gob.es/es/temporada/ciclo-de-lied-2026-2027/anja-mittermuller"
+ },
+ {
+  "id": "2027-02-02-teatro-c-el-cascanueces-the-nutcracker",
+  "date": "2027-02-02",
+  "end_date": "2027-02-14",
+  "kind": "run",
+  "time": "various",
+  "venue": "Teatro Capitol Gran Vía",
+  "category": "ballet",
+  "title": "El Cascanueces (The Nutcracker)",
+  "performers": "Ballet Clásico Internacional",
+  "programme": "Tchaikovsky",
+  "note": "2–7, 10–14 Feb (no show 9 Feb) · Tue–Thu 20:00, Fri 18:00, Sat–Sun 17:00",
+  "note_es": "2–7, 10–14 feb. (sin función el 9) · mar.–jue. 20:00, vie. 18:00, sáb.–dom. 17:00",
+  "status": "",
+  "url": "https://gruposmedia.com/cartelera/el-cascanueces-ballet-clasico-internacional/"
+ },
+ {
   "id": "2027-02-04-teatro-d-el-anzuelo-de-indias",
   "date": "2027-02-04",
   "end_date": "2027-02-21",
@@ -942,6 +1086,22 @@
   "note_es": "Sala Principal",
   "status": "",
   "url": "https://teatroclasico.inaem.gob.es/"
+ },
+ {
+  "id": "2027-02-04-teatro-e-sara-baras-infinita",
+  "date": "2027-02-04",
+  "end_date": "2027-04-04",
+  "kind": "run",
+  "time": "various",
+  "venue": "Teatro EDP Gran Vía",
+  "category": "flamenco",
+  "title": "Sara Baras: Infinita",
+  "performers": "Sara Baras",
+  "programme": "",
+  "note": "World premiere · Thu–Fri 20:00, Sat–Sun 17:30 (18:00 from 28 Mar) · no shows in Holy Week",
+  "note_es": "Estreno absoluto · jue.–vie. 20:00, sáb.–dom. 17:30 (18:00 desde el 28 mar.) · sin funciones en Semana Santa",
+  "status": "",
+  "url": "https://gruposmedia.com/cartelera/sara-baras-infinita/"
  },
  {
   "id": "2027-02-05-auditori-orcam-tiempo-de-camara-3-musica-para-la-",
@@ -1022,6 +1182,22 @@
   "note_es": "",
   "status": "",
   "url": "https://www.ibermusica.es/es/concierto/322/royal-concertgebouw-orchestra"
+ },
+ {
+  "id": "2027-02-09-teatro-d-mayte-martin-in-illo-tempore",
+  "date": "2027-02-09",
+  "end_date": null,
+  "kind": "concert",
+  "time": "",
+  "venue": "Teatro de la Zarzuela",
+  "category": "flamenco",
+  "title": "Mayte Martín: In illo tempore",
+  "performers": "Mayte Martín",
+  "programme": "",
+  "note": "Flamenco singer",
+  "note_es": "Cantaora",
+  "status": "",
+  "url": "https://teatrodelazarzuela.inaem.gob.es/es/temporada/conciertos-2026-2027/mayte-martin-in-illo-tempore"
  },
  {
   "id": "2027-02-11-auditori-ibermusica-munchner-philharmoniker-anne-",
@@ -1120,6 +1296,54 @@
   "url": "https://www.teatroreal.es/es/espectaculo/katia-kabanova"
  },
  {
+  "id": "2027-02-15-teatro-d-ciclo-de-lied-julian-pregardien",
+  "date": "2027-02-15",
+  "end_date": null,
+  "kind": "concert",
+  "time": "19:30",
+  "venue": "Teatro de la Zarzuela",
+  "category": "chamber",
+  "title": "Ciclo de Lied: Julian Prégardien",
+  "performers": "Julian Prégardien (tenor); Kristian Bezuidenhout (piano)",
+  "programme": "",
+  "note": "",
+  "note_es": "",
+  "status": "",
+  "url": "https://teatrodelazarzuela.inaem.gob.es/es/temporada/ciclo-de-lied-2026-2027/julian-pregardien"
+ },
+ {
+  "id": "2027-02-16-teatro-c-el-lago-de-los-cisnes-swan-lake",
+  "date": "2027-02-16",
+  "end_date": "2027-02-21",
+  "kind": "run",
+  "time": "various",
+  "venue": "Teatro Capitol Gran Vía",
+  "category": "ballet",
+  "title": "El lago de los cisnes (Swan Lake)",
+  "performers": "Ballet Clásico Internacional",
+  "programme": "Tchaikovsky; choreography after Petipa & Ivanov (version by Andréi Sharáyev)",
+  "note": "16, 17, 18 Feb · 20:00; 19 Feb · 18:00; 21 Feb · 17:00 (no show 20 Feb)",
+  "note_es": "16, 17, 18 feb. · 20:00; 19 feb. · 18:00; 21 feb. · 17:00 (sin función el 20)",
+  "status": "",
+  "url": "https://gruposmedia.com/cartelera/el-lago-de-los-cisnes-ballet-clasico-internacional-2/"
+ },
+ {
+  "id": "2027-02-17-auditori-cndm-zimmermann-queyras-perianes",
+  "date": "2027-02-17",
+  "end_date": null,
+  "kind": "concert",
+  "time": "19:30",
+  "venue": "Auditorio Nacional – Sala de Cámara",
+  "category": "chamber",
+  "title": "CNDM: Zimmermann, Queyras & Perianes",
+  "performers": "Tabea Zimmermann (viola); Jean-Guihen Queyras (cello); Javier Perianes (piano)",
+  "programme": "R. & C. Schumann, Joachim, Brahms, Kurtág",
+  "note": "Liceo de Cámara XXI",
+  "note_es": "Liceo de Cámara XXI",
+  "status": "",
+  "url": "https://cndm.inaem.gob.es/ciclo/liceo-de-camara-xxi"
+ },
+ {
   "id": "2027-02-18-teatro-e-al-amanecer",
   "date": "2027-02-18",
   "end_date": "2027-03-07",
@@ -1184,6 +1408,22 @@
   "url": "https://ocne.inaem.gob.es/"
  },
  {
+  "id": "2027-02-23-teatro-c-la-bella-durmiente-the-sleeping-beauty",
+  "date": "2027-02-23",
+  "end_date": "2027-02-28",
+  "kind": "run",
+  "time": "various",
+  "venue": "Teatro Capitol Gran Vía",
+  "category": "ballet",
+  "title": "La Bella Durmiente (The Sleeping Beauty)",
+  "performers": "Ballet Clásico Internacional",
+  "programme": "Tchaikovsky",
+  "note": "23, 24, 25 Feb · 20:00; 26 Feb · 18:00; 27, 28 Feb · 17:00",
+  "note_es": "23, 24, 25 feb. · 20:00; 26 feb. · 18:00; 27, 28 feb. · 17:00",
+  "status": "",
+  "url": "https://gruposmedia.com/cartelera/la-bella-durmiente-ballet-clasico-internacional/"
+ },
+ {
   "id": "2027-02-24-teatro-r-flamenco-real-maria-moreno-benito-bernal",
   "date": "2027-02-24",
   "end_date": "2027-02-26",
@@ -1198,6 +1438,38 @@
   "note_es": "24, 25 feb. 20:00; 26 feb. 19:00 y 21:00",
   "status": "",
   "url": "https://www.teatroreal.es/es/espectaculo/maria-moreno-y-benito-bernal"
+ },
+ {
+  "id": "2027-02-25-auditori-cndm-universo-barroco-per-monsieur-pisen",
+  "date": "2027-02-25",
+  "end_date": null,
+  "kind": "concert",
+  "time": "19:30",
+  "venue": "Auditorio Nacional – Sala de Cámara",
+  "category": "chamber",
+  "title": "CNDM Universo Barroco: Per monsieur Pisendel",
+  "performers": "OBNI; Miriam Hontana (violin & direction)",
+  "programme": "Vivaldi, Pisendel",
+  "note": "",
+  "note_es": "",
+  "status": "",
+  "url": "https://cndm.inaem.gob.es/eventos/202702"
+ },
+ {
+  "id": "2027-02-25-teatros--don-quijote",
+  "date": "2027-02-25",
+  "end_date": "2027-02-27",
+  "kind": "run",
+  "time": "20:00",
+  "venue": "Teatros del Canal",
+  "category": "ballet",
+  "title": "Don Quijote",
+  "performers": "Compañía Nacional de Danza; José Carlos Martínez (choreography)",
+  "programme": "Minkus",
+  "note": "25, 26, 27 Feb · Sala Roja",
+  "note_es": "25, 26, 27 feb. · Sala Roja",
+  "status": "",
+  "url": "https://cndanza.inaem.gob.es/en/repertoire/don-quixote/"
  },
  {
   "id": "2027-02-25-teatro-e-el-eslabon-perdido",
@@ -1278,6 +1550,22 @@
   "note_es": "",
   "status": "",
   "url": "https://www.ibermusica.es/es/concierto/323/sinfonica-de-amberes"
+ },
+ {
+  "id": "2027-03-05-auditori-cndm-universo-barroco-membra-jesu-nostri",
+  "date": "2027-03-05",
+  "end_date": null,
+  "kind": "concert",
+  "time": "19:30",
+  "venue": "Auditorio Nacional – Sala de Cámara",
+  "category": "choral",
+  "title": "CNDM Universo Barroco: Membra Jesu Nostri",
+  "performers": "Cantoría; Jorge Losana (director)",
+  "programme": "Buxtehude: Membra Jesu Nostri BuxWV 75",
+  "note": "",
+  "note_es": "",
+  "status": "",
+  "url": "https://cndm.inaem.gob.es/eventos/202703"
  },
  {
   "id": "2027-03-05-auditori-ocne-sinfonico-14",
@@ -1392,6 +1680,22 @@
   "url": "https://www.teatroreal.es/es/espectaculo/bodas-sangre"
  },
  {
+  "id": "2027-03-10-auditori-cndm-trio-arbos",
+  "date": "2027-03-10",
+  "end_date": null,
+  "kind": "concert",
+  "time": "19:30",
+  "venue": "Auditorio Nacional – Sala de Cámara",
+  "category": "chamber",
+  "title": "CNDM: Trío Arbós",
+  "performers": "Trío Arbós",
+  "programme": "Schubert: Trio Op. 99 · Brahms: Trio Op. 8",
+  "note": "Liceo de Cámara XXI",
+  "note_es": "Liceo de Cámara XXI",
+  "status": "",
+  "url": "https://cndm.inaem.gob.es/ciclo/liceo-de-camara-xxi"
+ },
+ {
   "id": "2027-03-10-teatro-e-el-cante-jondo-teoria-y-juego-del-duende",
   "date": "2027-03-10",
   "end_date": "2027-03-14",
@@ -1421,6 +1725,6 @@
   "note": "11–14, 17–21, 23, 24, 27, 28 Mar",
   "note_es": "11–14, 17–21, 23, 24, 27, 28 mar.",
   "status": "",
-  "url": "https://teatrodelazarzuela.inaem.gob.es/"
+  "url": "https://teatrodelazarzuela.inaem.gob.es/es/temporada/lirica-2026-2027/la-bruja"
  }
 ]
