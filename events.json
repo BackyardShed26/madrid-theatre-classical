@@ -32,6 +32,22 @@
   "url": "https://www.teatroespanol.es/me-case-por-alegria"
  },
  {
+  "id": "2026-11-27-teatro-d-largo-viaje-hacia-la-noche",
+  "date": "2026-11-27",
+  "end_date": "2027-01-03",
+  "kind": "run",
+  "time": "various",
+  "venue": "Teatro de la Abadía",
+  "category": "theatre",
+  "title": "Largo viaje hacia la noche",
+  "performers": "Eugene O'Neill; Ernesto Caballero (director); Carlos Hipólito, Mapi Sagaseta, Nicolás Illoro, Álex Villazán",
+  "programme": "",
+  "note": "Until 3 Jan · Tue–Sat 19:00, Sun 18:30 · Sala Juan de la Cruz",
+  "note_es": "Hasta el 3 ene. · mar.–sáb. 19:00, dom. 18:30 · Sala Juan de la Cruz",
+  "status": "",
+  "url": "https://www.teatroabadia.com/espectaculo/largo-viaje-hacia-la-noche-2/"
+ },
+ {
   "id": "2026-12-04-teatro-d-andromeda-y-perseo",
   "date": "2026-12-04",
   "end_date": "2026-12-13",
@@ -112,36 +128,20 @@
   "url": "https://www.cdcm.madrid/teatroscanal/espectaculo/cibeles-ritual"
  },
  {
-  "id": "2026-12-10-auditori-cndm-cuarteto-casals",
+  "id": "2026-12-10-centro-d-tierra-bendita",
   "date": "2026-12-10",
-  "end_date": null,
-  "kind": "concert",
-  "time": "19:30",
-  "venue": "Auditorio Nacional – Sala de Cámara",
-  "category": "chamber",
-  "title": "CNDM: Cuarteto Casals",
-  "performers": "Cuarteto Casals",
+  "end_date": "2026-12-23",
+  "kind": "run",
+  "time": "various",
+  "venue": "Centro Danza Matadero",
+  "category": "flamenco",
+  "title": "Tierra bendita",
+  "performers": "Ballet Flamenco de Andalucía; Patricia Guerrero (choreography)",
   "programme": "",
-  "note": "",
-  "note_es": "",
-  "status": "",
-  "url": "https://auditorionacional.inaem.gob.es/es/programacion/cndm-cuarteto-casals-4"
- },
- {
-  "id": "2026-12-10-auditori-ibermusica-handels-messiah",
-  "date": "2026-12-10",
-  "end_date": null,
-  "kind": "concert",
-  "time": "19:30",
-  "venue": "Auditorio Nacional – Sala Sinfónica",
-  "category": "choral",
-  "title": "Ibermúsica: Handel’s Messiah",
-  "performers": "Le Concert d’Astrée; Emmanuelle Haïm",
-  "programme": "Handel: Messiah",
-  "note": "",
-  "note_es": "",
-  "status": "",
-  "url": "https://www.ibermusica.es/es/concierto/315/el-mesias-de-haendel"
+  "note": "10–13, 17–20, 22, 23 Dec · Nave 11 · sold out",
+  "note_es": "10–13, 17–20, 22, 23 dic. · Nave 11 · entradas agotadas",
+  "status": "sold_out",
+  "url": "https://www.centrodanzamatadero.es/actividades/ballet-flamenco-de-andalucia-0"
  },
  {
   "id": "2026-12-11-teatros--concierto-de-villancicos",
@@ -349,7 +349,7 @@
   "note": "Extraordinary concert",
   "note_es": "Concierto extraordinario",
   "status": "",
-  "url": "https://cndm.inaem.gob.es/eventos/202612"
+  "url": "https://cndm.inaem.gob.es/node/23900"
  },
  {
   "id": "2026-12-17-teatro-r-gala-de-navidad-carmina-burana",
@@ -382,6 +382,22 @@
   "note_es": "",
   "status": "",
   "url": "https://teatrodelazarzuela.inaem.gob.es/es/temporada/danza-2026-2027/bailar-al-gallo-musica-y-danza-para-la-generación-del-27"
+ },
+ {
+  "id": "2026-12-18-auditori-cndm-jean-rondeau",
+  "date": "2026-12-18",
+  "end_date": null,
+  "kind": "concert",
+  "time": "19:30",
+  "venue": "Auditorio Nacional – Sala de Cámara",
+  "category": "chamber",
+  "title": "CNDM: Jean Rondeau",
+  "performers": "Jean Rondeau (harpsichord)",
+  "programme": "",
+  "note": "En clave de concierto",
+  "note_es": "En clave de concierto",
+  "status": "",
+  "url": "https://cndm.inaem.gob.es/node/23835"
  },
  {
   "id": "2026-12-18-teatro-r-el-mesias-messiah",
@@ -592,6 +608,38 @@
   "url": "https://www.teatroreal.es/es/espectaculo/fedora"
  },
  {
+  "id": "2027-01-07-teatros--viento-blanco",
+  "date": "2027-01-07",
+  "end_date": "2027-01-10",
+  "kind": "run",
+  "time": "various",
+  "venue": "Teatros del Canal",
+  "category": "theatre",
+  "title": "Viento blanco",
+  "performers": "Santiago Loza; Compañía Teatro Futuro; Juanse Rausch & Valeria Lois (direction)",
+  "programme": "",
+  "note": "7, 8, 9, 10 Jan",
+  "note_es": "7, 8, 9, 10 ene.",
+  "status": "",
+  "url": "https://www.cdcm.madrid/teatroscanal/espectaculo/santiago-loza-compania-teatro-futuro"
+ },
+ {
+  "id": "2027-01-08-auditori-cndm-universo-beethoven-cuarteto-cosmos",
+  "date": "2027-01-08",
+  "end_date": null,
+  "kind": "concert",
+  "time": "19:30",
+  "venue": "Auditorio Nacional – Sala de Cámara",
+  "category": "chamber",
+  "title": "CNDM Universo Beethoven: Cuarteto Cosmos",
+  "performers": "Cuarteto Cosmos",
+  "programme": "",
+  "note": "Universo Beethoven",
+  "note_es": "Universo Beethoven",
+  "status": "",
+  "url": "https://cndm.inaem.gob.es/node/23776"
+ },
+ {
   "id": "2027-01-09-auditori-cndm-julia-fischer-quartet-amihai-grosz",
   "date": "2027-01-09",
   "end_date": null,
@@ -605,18 +653,18 @@
   "note": "Liceo de Cámara XXI",
   "note_es": "Liceo de Cámara XXI",
   "status": "",
-  "url": "https://cndm.inaem.gob.es/ciclo/liceo-de-camara-xxi"
+  "url": "https://cndm.inaem.gob.es/node/23867"
  },
  {
   "id": "2027-01-10-auditori-ibermusica-philharmonia-orchestra",
   "date": "2027-01-10",
   "end_date": null,
   "kind": "concert",
-  "time": "",
+  "time": "19:30",
   "venue": "Auditorio Nacional – Sala Sinfónica",
   "category": "orchestral",
   "title": "Ibermúsica: Philharmonia Orchestra",
-  "performers": "Philharmonia Orchestra; Esa-Pekka Salonen; Leif Ove Andsnes; Leila Josefowicz",
+  "performers": "Philharmonia Orchestra; Esa-Pekka Salonen (conductor); Leif Ove Andsnes (piano)",
   "programme": "",
   "note": "",
   "note_es": "",
@@ -628,11 +676,11 @@
   "date": "2027-01-11",
   "end_date": null,
   "kind": "concert",
-  "time": "",
+  "time": "19:30",
   "venue": "Auditorio Nacional – Sala Sinfónica",
   "category": "orchestral",
   "title": "Ibermúsica: Philharmonia Orchestra",
-  "performers": "Philharmonia Orchestra; Esa-Pekka Salonen; Leif Ove Andsnes; Leila Josefowicz",
+  "performers": "Philharmonia Orchestra; Esa-Pekka Salonen (conductor); Leila Josefowicz (violin)",
   "programme": "",
   "note": "",
   "note_es": "",
@@ -644,7 +692,7 @@
   "date": "2027-01-12",
   "end_date": null,
   "kind": "concert",
-  "time": "",
+  "time": "19:30",
   "venue": "Auditorio Nacional – Sala Sinfónica",
   "category": "orchestral",
   "title": "Ibermúsica: Musikkollegium Winterthur",
@@ -670,6 +718,54 @@
   "note_es": "Estreno absoluto, con música",
   "status": "",
   "url": "https://www.cdcm.madrid/teatroscanal/espectaculo/juan-valderrama-santiago-sanchez-victor-lucas"
+ },
+ {
+  "id": "2027-01-13-teatro-d-casting-lear",
+  "date": "2027-01-13",
+  "end_date": "2027-01-17",
+  "kind": "run",
+  "time": "various",
+  "venue": "Teatro de la Abadía",
+  "category": "theatre",
+  "title": "Casting Lear",
+  "performers": "Andrea Jiménez & Úrsula Martínez (direction); Andrea Jiménez, Pablo Gallego and a different guest Lear each night",
+  "programme": "",
+  "note": "13–17 Jan · Wed–Sat 20:00, Sun 19:30 · Sala José Luis Alonso · sold out",
+  "note_es": "13–17 ene. · mié.–sáb. 20:00, dom. 19:30 · Sala José Luis Alonso · entradas agotadas",
+  "status": "sold_out",
+  "url": "https://www.teatroabadia.com/espectaculo/casting-lear-3/"
+ },
+ {
+  "id": "2027-01-14-auditori-cndm-series-20-21-klangforum-wien",
+  "date": "2027-01-14",
+  "end_date": null,
+  "kind": "concert",
+  "time": "19:30",
+  "venue": "Auditorio Nacional – Sala de Cámara",
+  "category": "chamber",
+  "title": "CNDM Series 20/21: Klangforum Wien",
+  "performers": "Klangforum Wien; Ingo Metzmacher (conductor)",
+  "programme": "",
+  "note": "Extraordinary concert · Series 20/21",
+  "note_es": "Concierto extraordinario · Series 20/21",
+  "status": "",
+  "url": "https://cndm.inaem.gob.es/node/23775"
+ },
+ {
+  "id": "2027-01-14-teatro-d-el-circulo-de-tiza-caucasiano",
+  "date": "2027-01-14",
+  "end_date": "2027-02-07",
+  "kind": "run",
+  "time": "various",
+  "venue": "Teatro de la Abadía",
+  "category": "theatre",
+  "title": "El círculo de tiza caucasiano",
+  "performers": "Bertolt Brecht; Beatriz Argüello (director); Teatro de La Abadía (Abadía 44 company)",
+  "programme": "",
+  "note": "14 Jan – 7 Feb · Tue–Sat 19:00, Sun 18:30 · Sala Juan de la Cruz",
+  "note_es": "14 ene. – 7 feb. · mar.–sáb. 19:00, dom. 18:30 · Sala Juan de la Cruz",
+  "status": "",
+  "url": "https://www.teatroabadia.com/espectaculo/el-circulo-de-tiza-caucasiano/"
  },
  {
   "id": "2027-01-15-auditori-ocne-sinfonico-10",
@@ -718,6 +814,22 @@
   "note_es": "Sala principal",
   "status": "",
   "url": "https://www.teatroespanol.es/historia-de-una-escalera-0"
+ },
+ {
+  "id": "2027-01-16-auditori-cndm-bach-vermut-juan-de-la-rubia",
+  "date": "2027-01-16",
+  "end_date": null,
+  "kind": "concert",
+  "time": "12:00",
+  "venue": "Auditorio Nacional – Sala Sinfónica",
+  "category": "chamber",
+  "title": "CNDM Bach Vermut: Juan de la Rubia",
+  "performers": "Juan de la Rubia (organ)",
+  "programme": "",
+  "note": "Bach Vermut organ series",
+  "note_es": "Ciclo de órgano Bach Vermut",
+  "status": "",
+  "url": "https://cndm.inaem.gob.es/node/23845"
  },
  {
   "id": "2027-01-16-auditori-ocne-sinfonico-10",
@@ -781,7 +893,7 @@
   "note": "Baroque zarzuela · modern premiere",
   "note_es": "Zarzuela barroca · estreno en tiempos modernos",
   "status": "",
-  "url": "https://cndm.inaem.gob.es/eventos/202701"
+  "url": "https://cndm.inaem.gob.es/node/23803"
  },
  {
   "id": "2027-01-19-teatro-d-homenaje-a-alfredo-kraus",
@@ -800,22 +912,6 @@
   "url": "https://teatrodelazarzuela.inaem.gob.es/es/temporada/conciertos-2026-2027/homenaje-a-alfredo-kraus"
  },
  {
-  "id": "2027-01-21-auditori-ibermusica-filarmonica-della-scala",
-  "date": "2027-01-21",
-  "end_date": null,
-  "kind": "concert",
-  "time": "",
-  "venue": "Auditorio Nacional – Sala Sinfónica",
-  "category": "orchestral",
-  "title": "Ibermúsica: Filarmonica della Scala",
-  "performers": "Filarmonica della Scala; Riccardo Chailly; Gautier Capuçon (cello)",
-  "programme": "",
-  "note": "",
-  "note_es": "",
-  "status": "",
-  "url": "https://www.ibermusica.es/es/concierto/319/filarmonica-della-scala"
- },
- {
   "id": "2027-01-21-teatro-m-orquesta-y-coro-rtve-lalo-saint-saens",
   "date": "2027-01-21",
   "end_date": null,
@@ -830,6 +926,38 @@
   "note_es": "",
   "status": "",
   "url": "https://www.rtve.es/orquesta-coro/"
+ },
+ {
+  "id": "2027-01-21-auditori-cndm-fazil-say-signum-saxophone-quartet",
+  "date": "2027-01-21",
+  "end_date": null,
+  "kind": "concert",
+  "time": "19:30",
+  "venue": "Auditorio Nacional – Sala de Cámara",
+  "category": "chamber",
+  "title": "CNDM: Fazil Say & Signum Saxophone Quartet",
+  "performers": "Fazil Say (piano); Signum Saxophone Quartet",
+  "programme": "",
+  "note": "Fronteras",
+  "note_es": "Fronteras",
+  "status": "",
+  "url": "https://cndm.inaem.gob.es/node/23817"
+ },
+ {
+  "id": "2027-01-21-auditori-ibermusica-filarmonica-della-scala",
+  "date": "2027-01-21",
+  "end_date": null,
+  "kind": "concert",
+  "time": "19:30",
+  "venue": "Auditorio Nacional – Sala Sinfónica",
+  "category": "orchestral",
+  "title": "Ibermúsica: Filarmonica della Scala",
+  "performers": "Filarmonica della Scala; Riccardo Chailly; Gautier Capuçon (cello)",
+  "programme": "",
+  "note": "",
+  "note_es": "",
+  "status": "",
+  "url": "https://www.ibermusica.es/es/concierto/319/filarmonica-della-scala"
  },
  {
   "id": "2027-01-21-teatro-d-guiton-onofre-el-picaro-perdido",
@@ -862,6 +990,22 @@
   "note_es": "Salón de los balcones",
   "status": "",
   "url": "https://www.teatroespanol.es/las-cartas-boca-abajo"
+ },
+ {
+  "id": "2027-01-21-teatro-d-los-dias-titanicos",
+  "date": "2027-01-21",
+  "end_date": "2027-02-14",
+  "kind": "run",
+  "time": "various",
+  "venue": "Teatro de la Abadía",
+  "category": "theatre",
+  "title": "Los días titánicos",
+  "performers": "Antonio Rincón-Cano; Beatriz Jaén (director); David Castillo, Paula Mira, Lucía Quintana",
+  "programme": "",
+  "note": "21 Jan – 14 Feb · Tue–Sat 20:00, Sun 19:30 · Sala José Luis Alonso",
+  "note_es": "21 ene. – 14 feb. · mar.–sáb. 20:00, dom. 19:30 · Sala José Luis Alonso",
+  "status": "",
+  "url": "https://www.teatroabadia.com/espectaculo/los-dias-titanicos/"
  },
  {
   "id": "2027-01-22-teatro-m-orquesta-y-coro-rtve-lalo-saint-saens",
@@ -960,11 +1104,43 @@
   "url": "https://teatrodelazarzuela.inaem.gob.es/es/temporada/ciclo-de-lied-2026-2027/anna-lucia-ritcher-gerold-huber"
  },
  {
+  "id": "2027-01-25-auditori-cndm-fazil-say",
+  "date": "2027-01-25",
+  "end_date": null,
+  "kind": "concert",
+  "time": "19:30",
+  "venue": "Auditorio Nacional – Sala de Cámara",
+  "category": "chamber",
+  "title": "CNDM: Fazil Say",
+  "performers": "Fazil Say (piano)",
+  "programme": "",
+  "note": "Piano recital · Fronteras",
+  "note_es": "Recital de piano · Fronteras",
+  "status": "",
+  "url": "https://cndm.inaem.gob.es/node/23819"
+ },
+ {
+  "id": "2027-01-27-auditori-cndm-irene-roldan",
+  "date": "2027-01-27",
+  "end_date": null,
+  "kind": "concert",
+  "time": "19:30",
+  "venue": "Auditorio Nacional – Sala de Cámara",
+  "category": "chamber",
+  "title": "CNDM: Irene Roldán",
+  "performers": "Irene Roldán",
+  "programme": "",
+  "note": "En clave de concierto",
+  "note_es": "En clave de concierto",
+  "status": "",
+  "url": "https://cndm.inaem.gob.es/node/23836"
+ },
+ {
   "id": "2027-01-27-auditori-ibermusica-deutsche-radio-philharmonie",
   "date": "2027-01-27",
   "end_date": null,
   "kind": "concert",
-  "time": "",
+  "time": "19:30",
   "venue": "Auditorio Nacional – Sala Sinfónica",
   "category": "orchestral",
   "title": "Ibermúsica: Deutsche Radio Philharmonie",
@@ -1005,7 +1181,7 @@
   "note": "",
   "note_es": "",
   "status": "",
-  "url": "https://cndm.inaem.gob.es/eventos/202701"
+  "url": "https://cndm.inaem.gob.es/node/23825"
  },
  {
   "id": "2027-01-28-teatro-d-los-gavilanes",
@@ -1022,6 +1198,22 @@
   "note_es": "Reposición · 28 ene. – 13 feb.",
   "status": "",
   "url": "https://teatrodelazarzuela.inaem.gob.es/es/temporada/lirica-2026-2027/los-gavilanes"
+ },
+ {
+  "id": "2027-01-29-auditori-cndm-andalucia-flamenca-esperanza-fernan",
+  "date": "2027-01-29",
+  "end_date": null,
+  "kind": "concert",
+  "time": "19:30",
+  "venue": "Auditorio Nacional – Sala de Cámara",
+  "category": "flamenco",
+  "title": "CNDM Andalucía Flamenca: Esperanza Fernández",
+  "performers": "Esperanza Fernández (cante)",
+  "programme": "",
+  "note": "Andalucía Flamenca",
+  "note_es": "Andalucía Flamenca",
+  "status": "",
+  "url": "https://cndm.inaem.gob.es/node/23805"
  },
  {
   "id": "2027-02-01-teatro-l-el-lago-de-los-cisnes-swan-lake",
@@ -1093,7 +1285,7 @@
   "end_date": "2027-04-04",
   "kind": "run",
   "time": "various",
-  "venue": "Teatro EDP Gran Vía",
+  "venue": "Teatro Gran Vía",
   "category": "flamenco",
   "title": "Sara Baras: Infinita",
   "performers": "Sara Baras",
@@ -1156,7 +1348,7 @@
   "date": "2027-02-07",
   "end_date": null,
   "kind": "concert",
-  "time": "",
+  "time": "19:30",
   "venue": "Auditorio Nacional – Sala Sinfónica",
   "category": "orchestral",
   "title": "Ibermúsica: Royal Concertgebouw Orchestra",
@@ -1172,7 +1364,7 @@
   "date": "2027-02-08",
   "end_date": null,
   "kind": "concert",
-  "time": "",
+  "time": "19:30",
   "venue": "Auditorio Nacional – Sala Sinfónica",
   "category": "orchestral",
   "title": "Ibermúsica: Royal Concertgebouw Orchestra",
@@ -1200,22 +1392,6 @@
   "url": "https://teatrodelazarzuela.inaem.gob.es/es/temporada/conciertos-2026-2027/mayte-martin-in-illo-tempore"
  },
  {
-  "id": "2027-02-11-auditori-ibermusica-munchner-philharmoniker-anne-",
-  "date": "2027-02-11",
-  "end_date": null,
-  "kind": "concert",
-  "time": "",
-  "venue": "Auditorio Nacional – Sala Sinfónica",
-  "category": "orchestral",
-  "title": "Ibermúsica: Münchner Philharmoniker & Anne-Sophie Mutter",
-  "performers": "Münchner Philharmoniker; Lahav Shani; Anne-Sophie Mutter",
-  "programme": "",
-  "note": "",
-  "note_es": "",
-  "status": "",
-  "url": "https://www.ibermusica.es/es/concierto/332/anne-sophie-mutter-y-munchner-philharmoniker"
- },
- {
   "id": "2027-02-11-teatro-m-orquesta-y-coro-rtve-dohnanyi-schubert-t",
   "date": "2027-02-11",
   "end_date": null,
@@ -1230,6 +1406,38 @@
   "note_es": "",
   "status": "",
   "url": "https://www.rtve.es/orquesta-coro/"
+ },
+ {
+  "id": "2027-02-11-auditori-ibermusica-munchner-philharmoniker-anne-",
+  "date": "2027-02-11",
+  "end_date": null,
+  "kind": "concert",
+  "time": "19:30",
+  "venue": "Auditorio Nacional – Sala Sinfónica",
+  "category": "orchestral",
+  "title": "Ibermúsica: Münchner Philharmoniker & Anne-Sophie Mutter",
+  "performers": "Münchner Philharmoniker; Lahav Shani; Anne-Sophie Mutter",
+  "programme": "",
+  "note": "",
+  "note_es": "",
+  "status": "",
+  "url": "https://www.ibermusica.es/es/concierto/332/anne-sophie-mutter-y-munchner-philharmoniker"
+ },
+ {
+  "id": "2027-02-11-centro-d-identidades",
+  "date": "2027-02-11",
+  "end_date": "2027-02-14",
+  "kind": "run",
+  "time": "various",
+  "venue": "Centro Danza Matadero",
+  "category": "flamenco",
+  "title": "Identidades",
+  "performers": "Ballet Nacional de España; Rubén Olmo (director)",
+  "programme": "Ritmos (Alberto Lorca) · A mi aire (Victoria Eugenia) · Arrieiro (Eduardo Martínez) · Flamenco-Rock-Andaluz (Rafaela Carrasco)",
+  "note": "11–13 Feb · 20:00; 14 Feb · 19:00 · Nave 11 · sold out",
+  "note_es": "11–13 feb. · 20:00; 14 feb. · 19:00 · Nave 11 · entradas agotadas",
+  "status": "sold_out",
+  "url": "https://www.centrodanzamatadero.es/actividades/ballet-nacional-de-espana"
  },
  {
   "id": "2027-02-12-teatro-m-orquesta-y-coro-rtve-dohnanyi-schubert-t",
@@ -1296,6 +1504,22 @@
   "url": "https://www.teatroreal.es/es/espectaculo/katia-kabanova"
  },
  {
+  "id": "2027-02-14-auditori-cndm-les-arts-en-madrid-michael-spyres",
+  "date": "2027-02-14",
+  "end_date": null,
+  "kind": "concert",
+  "time": "19:30",
+  "venue": "Auditorio Nacional – Sala Sinfónica",
+  "category": "orchestral",
+  "title": "CNDM Les Arts en Madrid: Michael Spyres",
+  "performers": "Michael Spyres (tenor); Orquestra de la Comunitat Valenciana; Mikko Franck (conductor)",
+  "programme": "",
+  "note": "Les Arts en Madrid",
+  "note_es": "Les Arts en Madrid",
+  "status": "",
+  "url": "https://cndm.inaem.gob.es/node/23838"
+ },
+ {
   "id": "2027-02-15-teatro-d-ciclo-de-lied-julian-pregardien",
   "date": "2027-02-15",
   "end_date": null,
@@ -1310,6 +1534,22 @@
   "note_es": "",
   "status": "",
   "url": "https://teatrodelazarzuela.inaem.gob.es/es/temporada/ciclo-de-lied-2026-2027/julian-pregardien"
+ },
+ {
+  "id": "2027-02-16-auditori-cndm-benjamin-alard",
+  "date": "2027-02-16",
+  "end_date": null,
+  "kind": "concert",
+  "time": "19:30",
+  "venue": "Auditorio Nacional – Sala de Cámara",
+  "category": "chamber",
+  "title": "CNDM: Benjamin Alard",
+  "performers": "Benjamin Alard",
+  "programme": "",
+  "note": "En clave de concierto",
+  "note_es": "En clave de concierto",
+  "status": "",
+  "url": "https://cndm.inaem.gob.es/node/23837"
  },
  {
   "id": "2027-02-16-teatro-c-el-lago-de-los-cisnes-swan-lake",
@@ -1341,7 +1581,7 @@
   "note": "Liceo de Cámara XXI",
   "note_es": "Liceo de Cámara XXI",
   "status": "",
-  "url": "https://cndm.inaem.gob.es/ciclo/liceo-de-camara-xxi"
+  "url": "https://cndm.inaem.gob.es/node/23868"
  },
  {
   "id": "2027-02-18-teatro-e-al-amanecer",
@@ -1360,6 +1600,38 @@
   "url": "https://www.teatroespanol.es/al-amanecer"
  },
  {
+  "id": "2027-02-18-teatro-d-la-interprete",
+  "date": "2027-02-18",
+  "end_date": "2027-04-04",
+  "kind": "run",
+  "time": "various",
+  "venue": "Teatro de la Abadía",
+  "category": "theatre",
+  "title": "La intérprete",
+  "performers": "Juan Mayorga (author & director); Natalia Hernández, Juan Paños",
+  "programme": "",
+  "note": "18 Feb – 4 Apr · Tue–Sat 19:00, Sun 18:30 · Sala Juan de la Cruz",
+  "note_es": "18 feb. – 4 abr. · mar.–sáb. 19:00, dom. 18:30 · Sala Juan de la Cruz",
+  "status": "",
+  "url": "https://www.teatroabadia.com/espectaculo/la-interprete/"
+ },
+ {
+  "id": "2027-02-19-auditori-cndm-benjamin-alard",
+  "date": "2027-02-19",
+  "end_date": null,
+  "kind": "concert",
+  "time": "19:30",
+  "venue": "Auditorio Nacional – Sala de Cámara",
+  "category": "chamber",
+  "title": "CNDM: Benjamin Alard",
+  "performers": "Benjamin Alard",
+  "programme": "",
+  "note": "En clave de concierto",
+  "note_es": "En clave de concierto",
+  "status": "",
+  "url": "https://cndm.inaem.gob.es/node/23839"
+ },
+ {
   "id": "2027-02-19-auditori-ocne-sinfonico-12",
   "date": "2027-02-19",
   "end_date": null,
@@ -1374,6 +1646,22 @@
   "note_es": "",
   "status": "",
   "url": "https://ocne.inaem.gob.es/"
+ },
+ {
+  "id": "2027-02-20-auditori-cndm-bach-vermut-lucie-akova",
+  "date": "2027-02-20",
+  "end_date": null,
+  "kind": "concert",
+  "time": "12:00",
+  "venue": "Auditorio Nacional – Sala Sinfónica",
+  "category": "chamber",
+  "title": "CNDM Bach Vermut: Lucie Žáková",
+  "performers": "Lucie Žáková (organ)",
+  "programme": "",
+  "note": "Bach Vermut organ series",
+  "note_es": "Ciclo de órgano Bach Vermut",
+  "status": "",
+  "url": "https://cndm.inaem.gob.es/node/23846"
  },
  {
   "id": "2027-02-20-auditori-ocne-sinfonico-12",
@@ -1406,6 +1694,22 @@
   "note_es": "",
   "status": "",
   "url": "https://ocne.inaem.gob.es/"
+ },
+ {
+  "id": "2027-02-21-auditori-cndm-universo-beethoven-jerusalem-quarte",
+  "date": "2027-02-21",
+  "end_date": null,
+  "kind": "concert",
+  "time": "19:30",
+  "venue": "Auditorio Nacional – Sala de Cámara",
+  "category": "chamber",
+  "title": "CNDM Universo Beethoven: Jerusalem Quartet",
+  "performers": "Cuarteto de Jerusalén (Jerusalem Quartet)",
+  "programme": "",
+  "note": "Universo Beethoven",
+  "note_es": "Universo Beethoven",
+  "status": "",
+  "url": "https://cndm.inaem.gob.es/node/23778"
  },
  {
   "id": "2027-02-23-teatro-c-la-bella-durmiente-the-sleeping-beauty",
@@ -1453,7 +1757,7 @@
   "note": "",
   "note_es": "",
   "status": "",
-  "url": "https://cndm.inaem.gob.es/eventos/202702"
+  "url": "https://cndm.inaem.gob.es/node/23826"
  },
  {
   "id": "2027-02-25-teatros--don-quijote",
@@ -1469,7 +1773,7 @@
   "note": "25, 26, 27 Feb · Sala Roja",
   "note_es": "25, 26, 27 feb. · Sala Roja",
   "status": "",
-  "url": "https://cndanza.inaem.gob.es/en/repertoire/don-quixote/"
+  "url": "https://www.cdcm.madrid/teatroscanal/espectaculo/compania-nacional-danza-muriel-romero"
  },
  {
   "id": "2027-02-25-teatro-e-el-eslabon-perdido",
@@ -1486,6 +1790,38 @@
   "note_es": "Sala pequeña Margarita Xirgu",
   "status": "",
   "url": "https://www.teatroespanol.es/el-eslabon-perdido"
+ },
+ {
+  "id": "2027-02-25-teatro-d-lo-cuento-o-no-lo-cuento",
+  "date": "2027-02-25",
+  "end_date": "2027-03-14",
+  "kind": "run",
+  "time": "various",
+  "venue": "Teatro de la Abadía",
+  "category": "theatre",
+  "title": "Lo cuento o no lo cuento",
+  "performers": "Lucía Miranda (author & director)",
+  "programme": "",
+  "note": "25 Feb – 14 Mar · Tue–Sat 20:00, Sun 19:30 · forum theatre, 12+ · Sala José Luis Alonso",
+  "note_es": "25 feb. – 14 mar. · mar.–sáb. 20:00, dom. 19:30 · teatro foro, +12 · Sala José Luis Alonso",
+  "status": "",
+  "url": "https://www.teatroabadia.com/espectaculo/lo-cuento-o-no-lo-cuento/"
+ },
+ {
+  "id": "2027-02-26-auditori-cndm-andalucia-flamenca-kiki-morente",
+  "date": "2027-02-26",
+  "end_date": null,
+  "kind": "concert",
+  "time": "19:30",
+  "venue": "Auditorio Nacional – Sala de Cámara",
+  "category": "flamenco",
+  "title": "CNDM Andalucía Flamenca: Kiki Morente",
+  "performers": "Kiki Morente (cante)",
+  "programme": "",
+  "note": "Andalucía Flamenca",
+  "note_es": "Andalucía Flamenca",
+  "status": "",
+  "url": "https://cndm.inaem.gob.es/node/23807"
  },
  {
   "id": "2027-02-26-auditori-ocne-sinfonico-13",
@@ -1540,7 +1876,7 @@
   "date": "2027-03-04",
   "end_date": null,
   "kind": "concert",
-  "time": "",
+  "time": "19:30",
   "venue": "Auditorio Nacional – Sala Sinfónica",
   "category": "orchestral",
   "title": "Ibermúsica: Antwerp Symphony Orchestra",
@@ -1565,7 +1901,7 @@
   "note": "",
   "note_es": "",
   "status": "",
-  "url": "https://cndm.inaem.gob.es/eventos/202703"
+  "url": "https://cndm.inaem.gob.es/node/23827"
  },
  {
   "id": "2027-03-05-auditori-ocne-sinfonico-14",
@@ -1604,7 +1940,7 @@
   "date": "2027-03-06",
   "end_date": null,
   "kind": "concert",
-  "time": "",
+  "time": "11:30",
   "venue": "Auditorio Nacional – Sala Sinfónica",
   "category": "choral",
   "title": "Ibermúsica: Vienna Boys Choir",
@@ -1646,6 +1982,22 @@
   "note_es": "",
   "status": "",
   "url": "https://ocne.inaem.gob.es/"
+ },
+ {
+  "id": "2027-03-08-auditori-cndm-l-arpeggiata-christina-pluhar",
+  "date": "2027-03-08",
+  "end_date": null,
+  "kind": "concert",
+  "time": "20:00",
+  "venue": "Auditorio Nacional – Sala Sinfónica",
+  "category": "chamber",
+  "title": "CNDM: L'Arpeggiata & Christina Pluhar",
+  "performers": "L'Arpeggiata; Christina Pluhar",
+  "programme": "",
+  "note": "Extraordinary concert · Fronteras",
+  "note_es": "Concierto extraordinario · Fronteras",
+  "status": "",
+  "url": "https://cndm.inaem.gob.es/node/23768"
  },
  {
   "id": "2027-03-09-teatro-r-bodas-de-sangre",
@@ -1693,7 +2045,7 @@
   "note": "Liceo de Cámara XXI",
   "note_es": "Liceo de Cámara XXI",
   "status": "",
-  "url": "https://cndm.inaem.gob.es/ciclo/liceo-de-camara-xxi"
+  "url": "https://cndm.inaem.gob.es/node/23869"
  },
  {
   "id": "2027-03-10-teatro-e-el-cante-jondo-teoria-y-juego-del-duende",
