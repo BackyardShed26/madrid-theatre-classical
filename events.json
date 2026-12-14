@@ -48,38 +48,6 @@
   "url": "https://www.teatroabadia.com/espectaculo/largo-viaje-hacia-la-noche-2/"
  },
  {
-  "id": "2026-12-04-teatro-d-andromeda-y-perseo",
-  "date": "2026-12-04",
-  "end_date": "2026-12-13",
-  "kind": "run",
-  "time": "various",
-  "venue": "Teatro de la Comedia",
-  "category": "zarzuela",
-  "title": "Andrómeda y Perseo",
-  "performers": "dir. Nuria Castejón · CNTC, Fundación Juan March & Teatro de la Zarzuela",
-  "programme": "Calderón de la Barca; music attributed to Juan Hidalgo",
-  "note": "Baroque musical theatre · Sala Principal",
-  "note_es": "Teatro musical barroco · Sala Principal",
-  "status": "",
-  "url": "https://teatrodelazarzuela.inaem.gob.es/es/temporada/teatro-musical-de-camara-2026-2027/andromeda-y-perseo"
- },
- {
-  "id": "2026-12-04-teatro-e-romancero-gitano",
-  "date": "2026-12-04",
-  "end_date": "2026-12-13",
-  "kind": "run",
-  "time": "various",
-  "venue": "Teatro Español",
-  "category": "theatre",
-  "title": "Romancero gitano",
-  "performers": "Federico García Lorca",
-  "programme": "",
-  "note": "Salón de los balcones",
-  "note_es": "Salón de los balcones",
-  "status": "",
-  "url": "https://www.teatroespanol.es/romancero-gitano"
- },
- {
   "id": "2026-12-05-teatros--a-puerta-cerrada",
   "date": "2026-12-05",
   "end_date": "2026-12-30",
@@ -128,22 +96,6 @@
   "url": "https://www.centrodanzamatadero.es/actividades/ballet-flamenco-de-andalucia-0"
  },
  {
-  "id": "2026-12-11-teatro-d-les-ballets-espagnols-de-la-argentina",
-  "date": "2026-12-11",
-  "end_date": "2026-12-13",
-  "kind": "run",
-  "time": "various",
-  "venue": "Teatro de la Zarzuela",
-  "category": "flamenco",
-  "title": "Les Ballets Espagnols de «La Argentina»",
-  "performers": "Compañía Antonio Najarro; José Miguel Pérez-Sierra (conductor)",
-  "programme": "Bautista: Juerga · Albéniz: Triana",
-  "note": "Spanish dance",
-  "note_es": "Danza española",
-  "status": "",
-  "url": "https://teatrodelazarzuela.inaem.gob.es/es/temporada/danza-2026-2027/les-ballets-espagnols-de-la-argentina"
- },
- {
   "id": "2026-12-12-teatro-l-el-cascanueces-the-nutcracker",
   "date": "2026-12-12",
   "end_date": "2027-01-25",
@@ -158,38 +110,6 @@
   "note_es": "12 dic. · 12:00; 13 dic. · 11:00; 2 ene. · 12:00; 3 ene. · 11:00; 4, 5 ene. · 12:00; 18, 25 ene. · 20:30",
   "status": "",
   "url": "https://balletdekiev.com/events/el-cascanueces-madrid-navidad/"
- },
- {
-  "id": "2026-12-13-auditori-ocne-sinfonico-09",
-  "date": "2026-12-13",
-  "end_date": null,
-  "kind": "concert",
-  "time": "11:30",
-  "venue": "Auditorio Nacional – Sala Sinfónica",
-  "category": "orchestral",
-  "title": "OCNE Sinfónico 09",
-  "performers": "Orquesta Nacional de España; Anna Rakitina; Josu de Solaun (piano)",
-  "programme": "Caroline Shaw: Entr’acte · Britten: Piano Concerto No. 1 · Elgar: Enigma Variations",
-  "note": "",
-  "note_es": "",
-  "status": "",
-  "url": "https://auditorionacional.inaem.gob.es/es/programacion/ocne-sinfonico-09-1"
- },
- {
-  "id": "2026-12-13-teatro-s-cinderella-christmas-panto",
-  "date": "2026-12-13",
-  "end_date": null,
-  "kind": "concert",
-  "time": "12:00, 16:00",
-  "venue": "Teatro Salesianos Estrecho",
-  "category": "theatre_en",
-  "title": "Cinderella (Christmas panto)",
-  "performers": "The Madrid Players; dir. Jez Beckett",
-  "programme": "",
-  "note": "Amateur company · in English",
-  "note_es": "Compañía amateur · en inglés",
-  "status": "",
-  "url": "https://www.madridplayers.org/"
  },
  {
   "id": "2026-12-16-teatro-r-simon-boccanegra",
@@ -328,8 +248,8 @@
   "venue": "Auditorio Nacional – Sala Sinfónica",
   "category": "orchestral",
   "title": "ORCAM: Resonancias de Navidad",
-  "performers": "Orquesta y Coro de la Comunidad de Madrid; Iván López-Reynoso",
-  "programme": "",
+  "performers": "Orquesta y Coro de la Comunidad de Madrid; Pequeños Cantores de la ORCAM; Iván López-Reynoso",
+  "programme": "Works by Fauré, Honegger and Saint-Saëns",
   "note": "",
   "note_es": "",
   "status": "",
@@ -1966,5 +1886,21 @@
   "note_es": "",
   "status": "",
   "url": "https://ocne.inaem.gob.es/"
+ },
+ {
+  "id": "2027-03-14-teatro-r-domingos-de-camara-iv",
+  "date": "2027-03-14",
+  "end_date": null,
+  "kind": "concert",
+  "time": "12:00",
+  "venue": "Teatro Real",
+  "category": "chamber",
+  "title": "Domingos de Cámara IV",
+  "performers": "Soloists of the Orquesta Titular del Teatro Real",
+  "programme": "",
+  "note": "",
+  "note_es": "",
+  "status": "",
+  "url": "https://www.teatroreal.es/en/show/chamber-music-sundays-iv-3"
  }
 ]
