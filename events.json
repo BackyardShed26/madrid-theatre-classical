@@ -204,7 +204,7 @@
   "programme": "Handel",
   "note": "",
   "note_es": "",
-  "status": "",
+  "status": "sold_out",
   "url": "https://www.teatroreal.es/es/espectaculo/mesias"
  },
  {
@@ -238,6 +238,22 @@
   "note_es": "Sala Principal",
   "status": "",
   "url": "https://teatroclasico.inaem.gob.es/"
+ },
+ {
+  "id": "2026-12-20-teatro-d-certamen-coreografia-danza-espanola-flamenco",
+  "date": "2026-12-20",
+  "end_date": null,
+  "kind": "concert",
+  "time": "",
+  "venue": "Teatro de la Zarzuela",
+  "category": "flamenco",
+  "title": "35th Certamen de Coreografía de Danza Española y Flamenco",
+  "performers": "",
+  "programme": "",
+  "note": "Choreography competition for Spanish dance and flamenco (35th edition)",
+  "note_es": "Certamen de coreografía de danza española y flamenco (35.ª edición)",
+  "status": "",
+  "url": "https://teatrodelazarzuela.inaem.gob.es/es/temporada/danza-2026-2027/35-certamen-de-coreografía-de-danza-española-y-flamenco"
  },
  {
   "id": "2026-12-21-auditori-orcam-resonancias-de-navidad",
@@ -692,11 +708,11 @@
   "date": "2027-01-19",
   "end_date": null,
   "kind": "concert",
-  "time": "",
+  "time": "19:30",
   "venue": "Teatro de la Zarzuela",
   "category": "zarzuela",
   "title": "Homenaje a Alfredo Kraus",
-  "performers": "José Miguel Pérez-Sierra (conductor)",
+  "performers": "Yolanda Auyanet; Ismael Jordi; Simón Orfila; José Miguel Pérez-Sierra (conductor)",
   "programme": "",
   "note": "Kraus centenary",
   "note_es": "Centenario de Kraus",
@@ -1902,5 +1918,21 @@
   "note_es": "",
   "status": "",
   "url": "https://www.teatroreal.es/en/show/chamber-music-sundays-iv-3"
+ },
+ {
+  "id": "2027-03-15-auditori-orcam-duelo-de-sombras",
+  "date": "2027-03-15",
+  "end_date": null,
+  "kind": "concert",
+  "time": "",
+  "venue": "Auditorio Nacional – Sala Sinfónica",
+  "category": "orchestral",
+  "title": "ORCAM: Duelo de sombras",
+  "performers": "Orquesta y Coro de la Comunidad de Madrid; Diego Matheuz; Jorge Puerta; Gustavo Castillo",
+  "programme": "Works inspired by the Americas",
+  "note": "",
+  "note_es": "",
+  "status": "",
+  "url": "https://auditorionacional.inaem.gob.es/es/programacion"
  }
 ]
