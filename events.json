@@ -192,38 +192,6 @@
   "url": "https://www.teatroreal.es/es/espectaculo/simon-boccanegra"
  },
  {
-  "id": "2026-12-17-auditori-cndm-universo-barroco-bach-christmas-ora",
-  "date": "2026-12-17",
-  "end_date": null,
-  "kind": "concert",
-  "time": "19:30",
-  "venue": "Auditorio Nacional – Sala Sinfónica",
-  "category": "choral",
-  "title": "CNDM Universo Barroco: Bach, Christmas Oratorio",
-  "performers": "Collegium Vocale Gent; Philippe Herreweghe (conductor); Marie-Luise Werneburg, Alex Potter, Guy Cutting, Florian Störtz",
-  "programme": "J. S. Bach: Weihnachtsoratorium BWV 248",
-  "note": "Extraordinary concert",
-  "note_es": "Concierto extraordinario",
-  "status": "",
-  "url": "https://cndm.inaem.gob.es/node/23900"
- },
- {
-  "id": "2026-12-17-teatro-r-gala-de-navidad-carmina-burana",
-  "date": "2026-12-17",
-  "end_date": null,
-  "kind": "concert",
-  "time": "19:30",
-  "venue": "Teatro Real",
-  "category": "choral",
-  "title": "Gala de Navidad: Carmina Burana",
-  "performers": "",
-  "programme": "Orff",
-  "note": "",
-  "note_es": "",
-  "status": "",
-  "url": "https://www.teatroreal.es/es/espectaculo/gala-de-navidad"
- },
- {
   "id": "2026-12-17-teatro-d-bailar-al-gallo-music-and-dance-for-the-",
   "date": "2026-12-17",
   "end_date": "2026-12-18",
@@ -288,6 +256,22 @@
   "url": "https://teatroclasico.inaem.gob.es/"
  },
  {
+  "id": "2026-12-19-auditori-cndm-jean-rondeau-sisyphus",
+  "date": "2026-12-19",
+  "end_date": null,
+  "kind": "concert",
+  "time": "22:30",
+  "venue": "Auditorio Nacional – Sala de Cámara",
+  "category": "chamber",
+  "title": "CNDM: Jean Rondeau – Sisyphus",
+  "performers": "Jean Rondeau (harpsichord)",
+  "programme": "Bach, Couperin, Biber, Ligeti",
+  "note": "Late-night concert · Fronteras",
+  "note_es": "Concierto nocturno · Fronteras",
+  "status": "",
+  "url": "https://cndm.inaem.gob.es/"
+ },
+ {
   "id": "2026-12-19-teatro-d-concierto-de-navidad",
   "date": "2026-12-19",
   "end_date": "2026-12-20",
@@ -334,6 +318,22 @@
   "note_es": "",
   "status": "",
   "url": "https://auditorionacional.inaem.gob.es/es/programacion"
+ },
+ {
+  "id": "2026-12-22-auditori-orquesta-sinfonica-de-madrid-concierto-de",
+  "date": "2026-12-22",
+  "end_date": null,
+  "kind": "concert",
+  "time": "19:30",
+  "venue": "Auditorio Nacional – Sala Sinfónica",
+  "category": "orchestral",
+  "title": "Orquesta Sinfónica de Madrid: Concierto de Navidad",
+  "performers": "Orquesta Sinfónica de Madrid; Coro Nacional de España; Juanjo Mena (conductor)",
+  "programme": "Beethoven: Symphony No. 9 \"Choral\"",
+  "note": "37th Christmas Concert · soloists TBA",
+  "note_es": "37.º Concierto de Navidad · solistas por anunciar",
+  "status": "",
+  "url": "https://osm.es/"
  },
  {
   "id": "2026-12-24-teatro-r-concierto-de-navidad",
@@ -654,6 +654,22 @@
   "note_es": "14 ene. – 7 feb. · mar.–sáb. 19:00, dom. 18:30 · Sala Juan de la Cruz",
   "status": "",
   "url": "https://www.teatroabadia.com/espectaculo/el-circulo-de-tiza-caucasiano/"
+ },
+ {
+  "id": "2027-01-15-auditori-cndm-leticia-moreno-edicson-ruiz-gonzalo",
+  "date": "2027-01-15",
+  "end_date": null,
+  "kind": "concert",
+  "time": "19:30",
+  "venue": "Auditorio Nacional – Sala de Cámara",
+  "category": "chamber",
+  "title": "CNDM: Leticia Moreno, Edicson Ruiz & Gonzalo Grau",
+  "performers": "Leticia Moreno (violin); Edicson Ruiz (double bass); Gonzalo Grau (percussion)",
+  "programme": "Oscher: Passacaglia after Bach BWV 582 · Grau: RumBach for J. S. (Spanish premieres)",
+  "note": "Fronteras",
+  "note_es": "Fronteras",
+  "status": "",
+  "url": "https://cndm.inaem.gob.es/"
  },
  {
   "id": "2027-01-15-auditori-ocne-sinfonico-10",
@@ -1120,6 +1136,22 @@
   "url": "https://cndm.inaem.gob.es/node/23825"
  },
  {
+  "id": "2027-01-28-auditori-orquesta-sinfonica-de-madrid-gustavo-gime",
+  "date": "2027-01-28",
+  "end_date": null,
+  "kind": "concert",
+  "time": "19:30",
+  "venue": "Auditorio Nacional – Sala Sinfónica",
+  "category": "orchestral",
+  "title": "Orquesta Sinfónica de Madrid: Gustavo Gimeno",
+  "performers": "Orquesta Sinfónica de Madrid; Gustavo Gimeno (conductor)",
+  "programme": "Smetana: three dances from The Bartered Bride · Janáček: Katya Kabanova suite · Dvořák: Symphony No. 9 \"From the New World\"",
+  "note": "",
+  "note_es": "",
+  "status": "",
+  "url": "https://osm.es/"
+ },
+ {
   "id": "2027-01-28-teatro-d-los-gavilanes",
   "date": "2027-01-28",
   "end_date": "2027-02-13",
@@ -1566,6 +1598,22 @@
   "note_es": "Liceo de Cámara XXI",
   "status": "",
   "url": "https://cndm.inaem.gob.es/node/23868"
+ },
+ {
+  "id": "2027-02-18-auditori-orquesta-sinfonica-de-madrid-elim-chan",
+  "date": "2027-02-18",
+  "end_date": null,
+  "kind": "concert",
+  "time": "19:30",
+  "venue": "Auditorio Nacional – Sala Sinfónica",
+  "category": "orchestral",
+  "title": "Orquesta Sinfónica de Madrid: Elim Chan",
+  "performers": "Orquesta Sinfónica de Madrid; Elim Chan (conductor)",
+  "programme": "Dvořák: The Noon Witch · Tchaikovsky: Romeo and Juliet · Debussy: Jeux · Ravel: Daphnis et Chloé Suite No. 2",
+  "note": "",
+  "note_es": "",
+  "status": "",
+  "url": "https://osm.es/"
  },
  {
   "id": "2027-02-18-teatro-e-al-amanecer",
@@ -2048,6 +2096,22 @@
   "url": "https://www.teatroespanol.es/el-cante-jondo"
  },
  {
+  "id": "2027-03-11-auditori-cndm-universo-barroco-hippocampus-richard",
+  "date": "2027-03-11",
+  "end_date": null,
+  "kind": "concert",
+  "time": "19:30",
+  "venue": "Auditorio Nacional – Sala de Cámara",
+  "category": "chamber",
+  "title": "CNDM Universo Barroco: Hippocampus & Richard Egarr",
+  "performers": "Hippocampus; Richard Egarr (harpsichord & direction)",
+  "programme": "Bach: Orchestral Suites Nos. 3 & 4 · keyboard dances (arr. Egarr/Martínez) · Asís Márquez: Suite orquestal (world premiere)",
+  "note": "",
+  "note_es": "",
+  "status": "",
+  "url": "https://cndm.inaem.gob.es/"
+ },
+ {
   "id": "2027-03-11-teatro-d-la-bruja",
   "date": "2027-03-11",
   "end_date": "2027-03-28",
@@ -2144,6 +2208,22 @@
   "url": "https://tickets.teatroreal.es/selection/event/date?productId=10230370413376"
  },
  {
+  "id": "2027-03-17-auditori-cndm-fazil-say-ecos-del-bosforo",
+  "date": "2027-03-17",
+  "end_date": null,
+  "kind": "concert",
+  "time": "19:30",
+  "venue": "Auditorio Nacional – Sala de Cámara",
+  "category": "chamber",
+  "title": "CNDM: Fazil Say – Ecos del Bósforo",
+  "performers": "Fazil Say (piano); Aslıhan And Say (flute); Aykut Köselerli (Turkish percussion)",
+  "programme": "Ecos del Bósforo",
+  "note": "Fronteras",
+  "note_es": "Fronteras",
+  "status": "",
+  "url": "https://cndm.inaem.gob.es/"
+ },
+ {
   "id": "2027-03-17-teatro-r-flamenco-real-farru-antonio-sanchez",
   "date": "2027-03-17",
   "end_date": "2027-03-19",
@@ -2158,5 +2238,21 @@
   "note_es": "Salón de Baile · 17, 18 mar. 20:00; 19 mar. 19:00 y 21:00",
   "status": "",
   "url": "https://www.teatroreal.es/en/show/farru-y-antonio-sanchez"
+ },
+ {
+  "id": "2027-03-18-auditori-orquesta-sinfonica-de-madrid-nuno-coelho",
+  "date": "2027-03-18",
+  "end_date": null,
+  "kind": "concert",
+  "time": "19:30",
+  "venue": "Auditorio Nacional – Sala Sinfónica",
+  "category": "orchestral",
+  "title": "Orquesta Sinfónica de Madrid: Nuno Coelho",
+  "performers": "Orquesta Sinfónica de Madrid; Nuno Coelho (conductor)",
+  "programme": "Work TBA · Shostakovich: Symphony No. 10",
+  "note": "",
+  "note_es": "",
+  "status": "",
+  "url": "https://osm.es/"
  }
 ]
