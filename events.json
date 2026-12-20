@@ -208,22 +208,6 @@
   "url": "https://teatroclasico.inaem.gob.es/"
  },
  {
-  "id": "2026-12-19-auditori-cndm-jean-rondeau-sisyphus",
-  "date": "2026-12-19",
-  "end_date": null,
-  "kind": "concert",
-  "time": "22:30",
-  "venue": "Auditorio Nacional – Sala de Cámara",
-  "category": "chamber",
-  "title": "CNDM: Jean Rondeau – Sisyphus",
-  "performers": "Jean Rondeau (harpsichord)",
-  "programme": "Bach, Couperin, Biber, Ligeti",
-  "note": "Late-night concert · Fronteras",
-  "note_es": "Concierto nocturno · Fronteras",
-  "status": "",
-  "url": "https://cndm.inaem.gob.es/"
- },
- {
   "id": "2026-12-19-teatro-d-concierto-de-navidad",
   "date": "2026-12-19",
   "end_date": "2026-12-20",
@@ -1114,8 +1098,8 @@
   "title": "Los gavilanes",
   "performers": "Jordi Bernàcer (conductor); Mario Gas (director)",
   "programme": "Jacinto Guerrero",
-  "note": "Revival · 28 Jan – 13 Feb",
-  "note_es": "Reposición · 28 ene. – 13 feb.",
+  "note": "Revival · 28, 29, 30, 31 Jan; 3, 4, 5, 6, 7, 10, 11, 12, 13 Feb",
+  "note_es": "Reposición · 28, 29, 30, 31 ene.; 3, 4, 5, 6, 7, 10, 11, 12, 13 feb.",
   "status": "",
   "url": "https://teatrodelazarzuela.inaem.gob.es/es/temporada/lirica-2026-2027/los-gavilanes"
  },
@@ -1545,7 +1529,7 @@
   "category": "chamber",
   "title": "CNDM: Zimmermann, Queyras & Perianes",
   "performers": "Tabea Zimmermann (viola); Jean-Guihen Queyras (cello); Javier Perianes (piano)",
-  "programme": "R. & C. Schumann, Joachim, Brahms, Kurtág",
+  "programme": "R. Schumann: Fantasiestücke Op. 73 · C. Schumann: Three Romances Op. 22 · Joachim: Hebrew Melodies Op. 9 · Brahms: Ballads and Romances Op. 75 (arr.), Intermezzi Op. 117, Trio Op. 114 · Kurtág: Signs, Games and Messages (selection)",
   "note": "Liceo de Cámara XXI",
   "note_es": "Liceo de Cámara XXI",
   "status": "",
