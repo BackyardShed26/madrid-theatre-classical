@@ -16,22 +16,6 @@
   "url": "https://www.teatroespanol.es/yerma"
  },
  {
-  "id": "2026-11-06-teatro-e-me-case-por-alegria",
-  "date": "2026-11-06",
-  "end_date": "2026-12-20",
-  "kind": "run",
-  "time": "various",
-  "venue": "Teatro Español",
-  "category": "theatre",
-  "title": "Me casé por alegría",
-  "performers": "Natalia Ginzburg",
-  "programme": "",
-  "note": "Sala pequeña Margarita Xirgu",
-  "note_es": "Sala pequeña Margarita Xirgu",
-  "status": "",
-  "url": "https://www.teatroespanol.es/me-case-por-alegria"
- },
- {
   "id": "2026-11-13-teatro-m-magda",
   "date": "2026-11-13",
   "end_date": "2026-12-27",
@@ -60,22 +44,6 @@
   "programme": "",
   "note": "Sala de la Princesa · 25 Nov – 27 Dec",
   "note_es": "Sala de la Princesa · 25 nov. – 27 dic.",
-  "status": "",
-  "url": "https://dramatico.inaem.gob.es/en/centro-dramatico-nacional-presenta-temporada-desde-el-drama-al-futuro/"
- },
- {
-  "id": "2026-11-26-teatro-v-quiero-imaginar-un-mundo",
-  "date": "2026-11-26",
-  "end_date": "2026-12-20",
-  "kind": "run",
-  "time": "various",
-  "venue": "Teatro Valle-Inclán",
-  "category": "theatre",
-  "title": "Quiero imaginar un mundo",
-  "performers": "Lautaro Perotti & Claudio Tolcachir (text & direction) · Centro Dramático Nacional",
-  "programme": "",
-  "note": "Sala Francisco Nieva · 26 Nov – 20 Dec",
-  "note_es": "Sala Francisco Nieva · 26 nov. – 20 dic.",
   "status": "",
   "url": "https://dramatico.inaem.gob.es/en/centro-dramatico-nacional-presenta-temporada-desde-el-drama-al-futuro/"
  },
@@ -208,38 +176,6 @@
   "url": "https://teatroclasico.inaem.gob.es/"
  },
  {
-  "id": "2026-12-19-teatro-d-concierto-de-navidad",
-  "date": "2026-12-19",
-  "end_date": "2026-12-20",
-  "kind": "run",
-  "time": "various",
-  "venue": "Teatro de la Comedia",
-  "category": "chamber",
-  "title": "Concierto de Navidad",
-  "performers": "Jordi Savall",
-  "programme": "Gaspar Sanz, Mateo Flecha and others",
-  "note": "Sala Principal",
-  "note_es": "Sala Principal",
-  "status": "",
-  "url": "https://teatroclasico.inaem.gob.es/"
- },
- {
-  "id": "2026-12-20-teatro-d-certamen-coreografia-danza-espanola-flamenco",
-  "date": "2026-12-20",
-  "end_date": null,
-  "kind": "concert",
-  "time": "",
-  "venue": "Teatro de la Zarzuela",
-  "category": "flamenco",
-  "title": "35th Certamen de Coreografía de Danza Española y Flamenco",
-  "performers": "",
-  "programme": "",
-  "note": "Choreography competition for Spanish dance and flamenco (35th edition)",
-  "note_es": "Certamen de coreografía de danza española y flamenco (35.ª edición)",
-  "status": "",
-  "url": "https://teatrodelazarzuela.inaem.gob.es/es/temporada/danza-2026-2027/35-certamen-de-coreografía-de-danza-española-y-flamenco"
- },
- {
   "id": "2026-12-21-auditori-orcam-resonancias-de-navidad",
   "date": "2026-12-21",
   "end_date": null,
@@ -272,6 +208,38 @@
   "url": "https://osm.es/"
  },
  {
+  "id": "2026-12-23-auditorio-atlantida-el-mesias",
+  "date": "2026-12-23",
+  "end_date": null,
+  "kind": "concert",
+  "time": "19:30",
+  "venue": "Auditorio Nacional – Sala de Cámara",
+  "category": "choral",
+  "title": "Atlántida Chamber Orchestra: El Mesías – Grandes coros y arias",
+  "performers": "Atlántida Chamber Orchestra & Choir; Alexandra Zamfira (soprano); Congyu Wang (piano); Manuel Tévar (conductor)",
+  "programme": "Haydn: Symphony No. 1; Piano Concerto No. 11; Handel: selections from Messiah",
+  "note": "",
+  "note_es": "",
+  "status": "",
+  "url": "https://auditorionacional.inaem.gob.es/es/programacion/atlantida-chamber-orchestra-el-mesias-grandes-coros-y-arias"
+ },
+ {
+  "id": "2026-12-23-auditorio-excelentia-el-mesias",
+  "date": "2026-12-23",
+  "end_date": null,
+  "kind": "concert",
+  "time": "19:30",
+  "venue": "Auditorio Nacional – Sala Sinfónica",
+  "category": "choral",
+  "title": "Excelentia: El Mesías de Händel",
+  "performers": "Sociedad Coral Excelentia de Madrid; Orquesta Clásica Santa Cecilia; Kynan Johns (conductor)",
+  "programme": "Handel: Messiah",
+  "note": "",
+  "note_es": "",
+  "status": "",
+  "url": "https://auditorionacional.inaem.gob.es/es/programacion/excelentia-el-mesias-de-handel-3"
+ },
+ {
   "id": "2026-12-24-teatro-r-concierto-de-navidad",
   "date": "2026-12-24",
   "end_date": null,
@@ -288,20 +256,36 @@
   "url": "https://www.teatroreal.es/es/espectaculo/concierto-navidad-0"
  },
  {
-  "id": "2026-12-27-teatro-r-domingos-de-camara-ii",
+  "id": "2026-12-26-auditorio-atlantida-ainhoa-arteta",
+  "date": "2026-12-26",
+  "end_date": null,
+  "kind": "concert",
+  "time": "11:30",
+  "venue": "Auditorio Nacional – Sala Sinfónica",
+  "category": "orchestral",
+  "title": "Atlántida Chamber Orchestra: Ainhoa Arteta – Concierto de Navidad",
+  "performers": "Atlántida Chamber Orchestra; Ainhoa Arteta (soprano); Jasper Chang (violin); Manuel Tévar (conductor)",
+  "programme": "Saint-Saëns: Introduction and Rondo Capriccioso; R. Strauss: Four Last Songs; Tchaikovsky: Swan Lake suite",
+  "note": "",
+  "note_es": "",
+  "status": "",
+  "url": "https://auditorionacional.inaem.gob.es/es/programacion/atlantida-chamber-orchestra-ainhoa-arteta-concierto-de-navidad"
+ },
+ {
+  "id": "2026-12-27-teatro-r-domingos-de-camara-iii",
   "date": "2026-12-27",
   "end_date": null,
   "kind": "concert",
   "time": "12:00",
   "venue": "Teatro Real",
   "category": "chamber",
-  "title": "Domingos de Cámara II",
+  "title": "Domingos de Cámara III",
   "performers": "Soloists of the Orquesta Titular del Teatro Real",
   "programme": "",
   "note": "",
   "note_es": "",
   "status": "",
-  "url": "https://www.teatroreal.es/es/espectaculo/domingos-camara-ii"
+  "url": "https://www.teatroreal.es/en/show/chamber-music-sundays-iii"
  },
  {
   "id": "2026-12-29-teatro-v-oniro",
@@ -704,20 +688,20 @@
   "url": "https://ocne.inaem.gob.es/"
  },
  {
-  "id": "2027-01-17-teatro-r-domingos-de-camara-iii",
+  "id": "2027-01-17-teatro-r-domingos-de-camara-ii",
   "date": "2027-01-17",
   "end_date": null,
   "kind": "concert",
   "time": "12:00",
   "venue": "Teatro Real",
   "category": "chamber",
-  "title": "Domingos de Cámara III",
+  "title": "Domingos de Cámara II",
   "performers": "Soloists of the Orquesta Titular del Teatro Real",
   "programme": "",
   "note": "",
   "note_es": "",
   "status": "",
-  "url": "https://www.teatroreal.es/es/espectaculo/domingos-camara-iii"
+  "url": "https://www.teatroreal.es/en/show/chamber-music-sundays-ii"
  },
  {
   "id": "2027-01-17-auditori-cndm-universo-barroco-jupiter-y-calisto",
@@ -1102,6 +1086,22 @@
   "note_es": "Reposición · 28, 29, 30, 31 ene.; 3, 4, 5, 6, 7, 10, 11, 12, 13 feb.",
   "status": "",
   "url": "https://teatrodelazarzuela.inaem.gob.es/es/temporada/lirica-2026-2027/los-gavilanes"
+ },
+ {
+  "id": "2027-01-28-teatros-olga-pericet-perspectiva",
+  "date": "2027-01-28",
+  "end_date": "2027-01-31",
+  "kind": "run",
+  "time": "various",
+  "venue": "Teatros del Canal",
+  "category": "flamenco",
+  "title": "Olga Pericet: Perspectiva de un baile sonoro",
+  "performers": "Olga Pericet",
+  "programme": "",
+  "note": "28, 29, 30 Jan · 19:30; 31 Jan · 18:00 · Sala Verde",
+  "note_es": "28, 29, 30 ene. · 19:30; 31 ene. · 18:00 · Sala Verde",
+  "status": "",
+  "url": "https://www.cdcm.madrid/teatroscanal/espectaculo/olga-pericet-3"
  },
  {
   "id": "2027-01-29-auditori-cndm-andalucia-flamenca-esperanza-fernan",
@@ -2174,6 +2174,22 @@
   "note_es": "Fronteras",
   "status": "",
   "url": "https://cndm.inaem.gob.es/"
+ },
+ {
+  "id": "2027-03-17-auditorio-impacta-pasion-san-mateo",
+  "date": "2027-03-17",
+  "end_date": null,
+  "kind": "concert",
+  "time": "19:30",
+  "venue": "Auditorio Nacional – Sala Sinfónica",
+  "category": "choral",
+  "title": "Impacta: Bach, Pasión según San Mateo",
+  "performers": "Freiburger Barockorchester; Zürcher Sing-Akademie; Pequeños Cantores de la ORCAM; Sir Simon Rattle (conductor); Reinoud van Mechelen; Tomàs Král; Miriam Feuersinger; Magdalena Kožená; Roderick Williams",
+  "programme": "Bach: St Matthew Passion, BWV 244",
+  "note": "",
+  "note_es": "",
+  "status": "",
+  "url": "https://auditorionacional.inaem.gob.es/es/programacion/impacta-pasion-segun-san-mateo-j-s-bach"
  },
  {
   "id": "2027-03-17-teatro-r-flamenco-real-farru-antonio-sanchez",
