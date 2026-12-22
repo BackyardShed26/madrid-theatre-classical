@@ -176,22 +176,6 @@
   "url": "https://teatroclasico.inaem.gob.es/"
  },
  {
-  "id": "2026-12-21-auditori-orcam-resonancias-de-navidad",
-  "date": "2026-12-21",
-  "end_date": null,
-  "kind": "concert",
-  "time": "19:30",
-  "venue": "Auditorio Nacional – Sala Sinfónica",
-  "category": "orchestral",
-  "title": "ORCAM: Resonancias de Navidad",
-  "performers": "Orquesta y Coro de la Comunidad de Madrid; Pequeños Cantores de la ORCAM; Iván López-Reynoso; Juan de la Rubia (organ)",
-  "programme": "Fauré: Cantique de Jean Racine · Honegger: Une cantate de Noël · Saint-Saëns: Symphony No. 3 \"Organ\"",
-  "note": "",
-  "note_es": "",
-  "status": "",
-  "url": "https://auditorionacional.inaem.gob.es/es/programacion"
- },
- {
   "id": "2026-12-22-auditori-orquesta-sinfonica-de-madrid-concierto-de",
   "date": "2026-12-22",
   "end_date": null,
@@ -512,6 +496,22 @@
   "url": "https://www.ibermusica.es/es/concierto/318/musikkollegium-winterthur"
  },
  {
+  "id": "2027-01-12-auditori-ocne-satelites-09-nanita-nana",
+  "date": "2027-01-12",
+  "end_date": null,
+  "kind": "concert",
+  "time": "19:30",
+  "venue": "Auditorio Nacional – Sala de Cámara",
+  "category": "chamber",
+  "title": "OCNE Satélites 09: Nanita, nana",
+  "performers": "Orquesta y Coro Nacionales de España (Satélites cycle); Serenitatem",
+  "programme": "Spanish lullabies and folk songs (arr. Bedmar, Pedrell) · Brahms · Cristóbal Halffter",
+  "note": "OCNE Satélites chamber series",
+  "note_es": "Ciclo de cámara Satélites de la OCNE",
+  "status": "",
+  "url": "https://ocne.inaem.gob.es/"
+ },
+ {
   "id": "2027-01-12-teatros--rafael-de-leon-el-otro-del-27",
   "date": "2027-01-12",
   "end_date": "2027-01-24",
@@ -734,6 +734,22 @@
   "note_es": "Centenario de Kraus",
   "status": "",
   "url": "https://teatrodelazarzuela.inaem.gob.es/es/temporada/conciertos-2026-2027/homenaje-a-alfredo-kraus"
+ },
+ {
+  "id": "2027-01-19-auditori-ocne-satelites-10-contrastes-spanish-pol",
+  "date": "2027-01-19",
+  "end_date": null,
+  "kind": "concert",
+  "time": "19:30",
+  "venue": "Auditorio Nacional – Sala de Cámara",
+  "category": "choral",
+  "title": "OCNE Satélites 10: Contrastes – Spanish polyphony for treble voices",
+  "performers": "Orquesta y Coro Nacionales de España (Satélites cycle); Voces Huelgas",
+  "programme": "Cancionero de Medinaceli · Guerrero · Sorozábal · Ruiz Aznar · Just · Prieto",
+  "note": "OCNE Satélites chamber series",
+  "note_es": "Ciclo de cámara Satélites de la OCNE",
+  "status": "",
+  "url": "https://ocne.inaem.gob.es/"
  },
  {
   "id": "2027-01-20-teatro-m-club-carino",
@@ -974,6 +990,22 @@
   "note_es": "",
   "status": "",
   "url": "https://auditorionacional.inaem.gob.es/es/programacion"
+ },
+ {
+  "id": "2027-01-26-auditori-ocne-satelites-11-lumina-natalis-maestro",
+  "date": "2027-01-26",
+  "end_date": null,
+  "kind": "concert",
+  "time": "19:30",
+  "venue": "Auditorio Nacional – Sala de Cámara",
+  "category": "chamber",
+  "title": "OCNE Satélites 11: Lumina Natalis – Maestros de capilla",
+  "performers": "Orquesta y Coro Nacionales de España (Satélites cycle); Ad Infinitum",
+  "programme": "18th-century Spanish chapel masters: Martí, Nebra, Rodríguez, Corselli, Sala",
+  "note": "OCNE Satélites chamber series",
+  "note_es": "Ciclo de cámara Satélites de la OCNE",
+  "status": "",
+  "url": "https://ocne.inaem.gob.es/"
  },
  {
   "id": "2027-01-27-auditori-cndm-irene-roldan",
@@ -1680,6 +1712,22 @@
   "url": "https://cndm.inaem.gob.es/node/23778"
  },
  {
+  "id": "2027-02-23-auditori-ocne-satelites-12-la-historia-del-soldad",
+  "date": "2027-02-23",
+  "end_date": null,
+  "kind": "concert",
+  "time": "19:30",
+  "venue": "Auditorio Nacional – Sala de Cámara",
+  "category": "chamber",
+  "title": "OCNE Satélites 12: La historia del soldado",
+  "performers": "Orquesta y Coro Nacionales de España (Satélites cycle); Ensemble Aurea; Daniel Huertas (conductor); Emilio Gavira (narrator)",
+  "programme": "Stravinsky: The Soldier’s Tale",
+  "note": "OCNE Satélites chamber series",
+  "note_es": "Ciclo de cámara Satélites de la OCNE",
+  "status": "",
+  "url": "https://ocne.inaem.gob.es/"
+ },
+ {
   "id": "2027-02-23-auditori-orcam-pasion-y-extasis",
   "date": "2027-02-23",
   "end_date": null,
@@ -1984,6 +2032,22 @@
   "url": "https://cndm.inaem.gob.es/node/23768"
  },
  {
+  "id": "2027-03-09-auditori-ocne-satelites-13-bernard-herrmann-no-so",
+  "date": "2027-03-09",
+  "end_date": null,
+  "kind": "concert",
+  "time": "19:30",
+  "venue": "Auditorio Nacional – Sala de Cámara",
+  "category": "chamber",
+  "title": "OCNE Satélites 13: Bernard Herrmann, no solo cine",
+  "performers": "Orquesta y Coro Nacionales de España (Satélites cycle); Diverso Ensemble",
+  "programme": "Herrmann: Echoes (string quartet) · Souvenirs de voyage (clarinet quintet)",
+  "note": "OCNE Satélites chamber series",
+  "note_es": "Ciclo de cámara Satélites de la OCNE",
+  "status": "",
+  "url": "https://ocne.inaem.gob.es/"
+ },
+ {
   "id": "2027-03-09-teatro-r-bodas-de-sangre",
   "date": "2027-03-09",
   "end_date": "2027-03-14",
@@ -2144,6 +2208,22 @@
   "url": "https://auditorionacional.inaem.gob.es/es/programacion"
  },
  {
+  "id": "2027-03-16-auditori-ocne-satelites-14-stabat-mater",
+  "date": "2027-03-16",
+  "end_date": null,
+  "kind": "concert",
+  "time": "19:30",
+  "venue": "Auditorio Nacional – Sala de Cámara",
+  "category": "chamber",
+  "title": "OCNE Satélites 14: Stabat Mater",
+  "performers": "Orquesta y Coro Nacionales de España (Satélites cycle); Septimæ Ensemble; Paloma Friedhoff (soprano); Diego Blázquez (tenor); Víctor Cruz (baritone)",
+  "programme": "Haydn: The Seven Last Words (selection) · Webern: Langsamer Satz · Ledesma: Stabat Mater",
+  "note": "OCNE Satélites chamber series",
+  "note_es": "Ciclo de cámara Satélites de la OCNE",
+  "status": "",
+  "url": "https://ocne.inaem.gob.es/"
+ },
+ {
   "id": "2027-03-16-teatro-r-jose-merce-luz-de-merce",
   "date": "2027-03-16",
   "end_date": null,
@@ -2222,5 +2302,53 @@
   "note_es": "",
   "status": "",
   "url": "https://osm.es/"
+ },
+ {
+  "id": "2027-03-20-auditori-cndm-bach-vermut-thomas-ospital",
+  "date": "2027-03-20",
+  "end_date": null,
+  "kind": "concert",
+  "time": "12:00",
+  "venue": "Auditorio Nacional – Sala Sinfónica",
+  "category": "chamber",
+  "title": "CNDM Bach Vermut: Thomas Ospital",
+  "performers": "Thomas Ospital (organ)",
+  "programme": "Organ improvisations on Murnau’s silent film Sunrise (1927)",
+  "note": "Bach Vermut organ series",
+  "note_es": "Ciclo de órgano Bach Vermut",
+  "status": "",
+  "url": "https://cndm.inaem.gob.es/"
+ },
+ {
+  "id": "2027-03-21-auditori-ocne-descubre-02",
+  "date": "2027-03-21",
+  "end_date": null,
+  "kind": "concert",
+  "time": "11:30",
+  "venue": "Auditorio Nacional – Sala Sinfónica",
+  "category": "orchestral",
+  "title": "OCNE Descubre 02",
+  "performers": "Orquesta Nacional de España; Miguel Sepúlveda (conductor); Sofía Martínez Villar (narrator)",
+  "programme": "Liszt: Les Préludes · Tchaikovsky: Swan Lake (selection)",
+  "note": "Descubre series · with narrator",
+  "note_es": "Ciclo Descubre · con narradora",
+  "status": "",
+  "url": "https://ocne.inaem.gob.es/"
+ },
+ {
+  "id": "2027-03-21-auditori-cndm-universo-barroco-bach-st-matthew-pa",
+  "date": "2027-03-21",
+  "end_date": null,
+  "kind": "concert",
+  "time": "18:00",
+  "venue": "Auditorio Nacional – Sala Sinfónica",
+  "category": "choral",
+  "title": "CNDM Universo Barroco: Bach, St Matthew Passion",
+  "performers": "Collegium 1704; Collegium Vocale 1704; Václav Luks (conductor); Eric Stoklossa (Evangelist); Matthias Winckhler (Jesus); Céline Scheen; Luciana Mancini; Krešimir Stražanac; Tomáš Šelc",
+  "programme": "Bach: St Matthew Passion, BWV 244",
+  "note": "",
+  "note_es": "",
+  "status": "",
+  "url": "https://cndm.inaem.gob.es/"
  }
 ]
