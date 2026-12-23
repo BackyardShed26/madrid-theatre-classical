@@ -176,22 +176,6 @@
   "url": "https://teatroclasico.inaem.gob.es/"
  },
  {
-  "id": "2026-12-22-auditori-orquesta-sinfonica-de-madrid-concierto-de",
-  "date": "2026-12-22",
-  "end_date": null,
-  "kind": "concert",
-  "time": "19:30",
-  "venue": "Auditorio Nacional – Sala Sinfónica",
-  "category": "orchestral",
-  "title": "Orquesta Sinfónica de Madrid: Concierto de Navidad",
-  "performers": "Orquesta Sinfónica de Madrid; Coro Nacional de España; Juanjo Mena (conductor)",
-  "programme": "Beethoven: Symphony No. 9 \"Choral\"",
-  "note": "37th Christmas Concert · soloists TBA",
-  "note_es": "37.º Concierto de Navidad · solistas por anunciar",
-  "status": "",
-  "url": "https://osm.es/"
- },
- {
   "id": "2026-12-23-auditorio-atlantida-el-mesias",
   "date": "2026-12-23",
   "end_date": null,
@@ -589,7 +573,7 @@
   "note": "Fronteras",
   "note_es": "Fronteras",
   "status": "",
-  "url": "https://cndm.inaem.gob.es/"
+  "url": "https://cndm.inaem.gob.es/node/23816"
  },
  {
   "id": "2027-01-15-auditori-ocne-sinfonico-10",
@@ -814,6 +798,22 @@
   "note_es": "",
   "status": "",
   "url": "https://www.ibermusica.es/es/concierto/319/filarmonica-della-scala"
+ },
+ {
+  "id": "2027-01-21-centro-d-mirage",
+  "date": "2027-01-21",
+  "end_date": "2027-01-23",
+  "kind": "run",
+  "time": "20:00",
+  "venue": "Centro Danza Matadero",
+  "category": "ballet",
+  "title": "Mirage",
+  "performers": "Ballet du Grand Théâtre de Genève (Ballet del Gran Teatro de Ginebra); Damien Jalet (choreography); Kohei Nawa (concept & set design)",
+  "programme": "Damien Jalet & Kohei Nawa: Mirage (Spanish premiere)",
+  "note": "21–23 Jan · 20:00 · Nave 11 · sold out",
+  "note_es": "21–23 ene. · 20:00 · Nave 11 · entradas agotadas",
+  "status": "sold_out",
+  "url": "https://www.centrodanzamatadero.es/actividades/damien-jalet-kohei-nawa-ballet-del-gran-teatro-de-ginebra"
  },
  {
   "id": "2027-01-21-teatro-d-guiton-onofre-el-picaro-perdido",
@@ -1101,7 +1101,7 @@
   "note": "",
   "note_es": "",
   "status": "",
-  "url": "https://osm.es/"
+  "url": "https://osm.es/actividades/calendario/sinfonico-4-ciclo-osm/gustavo-gimeno/1018/temporada/"
  },
  {
   "id": "2027-01-28-teatro-d-los-gavilanes",
@@ -1581,7 +1581,7 @@
   "note": "",
   "note_es": "",
   "status": "",
-  "url": "https://osm.es/"
+  "url": "https://osm.es/actividades/calendario/sinfonico-5-ciclo-osm/elim-chan/1019/temporada/"
  },
  {
   "id": "2027-02-18-teatro-e-al-amanecer",
@@ -2109,7 +2109,7 @@
   "note": "",
   "note_es": "",
   "status": "",
-  "url": "https://cndm.inaem.gob.es/"
+  "url": "https://cndm.inaem.gob.es/node/23828"
  },
  {
   "id": "2027-03-11-teatro-d-la-bruja",
@@ -2192,6 +2192,22 @@
   "url": "https://www.teatroreal.es/en/show/chamber-music-sundays-iv-3"
  },
  {
+  "id": "2027-03-14-auditori-cndm-universo-beethoven-cuarteto-leonkoro",
+  "date": "2027-03-14",
+  "end_date": null,
+  "kind": "concert",
+  "time": "19:30",
+  "venue": "Auditorio Nacional – Sala de Cámara",
+  "category": "chamber",
+  "title": "CNDM Universo Beethoven: Cuarteto Leonkoro",
+  "performers": "Cuarteto Leonkoro (Leonkoro Quartet)",
+  "programme": "Beethoven: String Quartets Op. 18 No. 4, Op. 95 'Serioso' & Op. 131",
+  "note": "Universo Beethoven · sold out",
+  "note_es": "Universo Beethoven · entradas agotadas",
+  "status": "sold_out",
+  "url": "https://cndm.inaem.gob.es/node/23779"
+ },
+ {
   "id": "2027-03-15-auditori-orcam-duelo-de-sombras",
   "date": "2027-03-15",
   "end_date": null,
@@ -2253,7 +2269,7 @@
   "note": "Fronteras",
   "note_es": "Fronteras",
   "status": "",
-  "url": "https://cndm.inaem.gob.es/"
+  "url": "https://cndm.inaem.gob.es/node/23820"
  },
  {
   "id": "2027-03-17-auditorio-impacta-pasion-san-mateo",
@@ -2301,7 +2317,23 @@
   "note": "",
   "note_es": "",
   "status": "",
-  "url": "https://osm.es/"
+  "url": "https://osm.es/actividades/calendario/sinfonico-6-ciclo-osm/nuno-coelho/1020/temporada/"
+ },
+ {
+  "id": "2027-03-19-auditori-cndm-andalucia-flamenca-sandra-carrasco",
+  "date": "2027-03-19",
+  "end_date": null,
+  "kind": "concert",
+  "time": "19:30",
+  "venue": "Auditorio Nacional – Sala de Cámara",
+  "category": "flamenco",
+  "title": "CNDM Andalucía Flamenca: Sandra Carrasco & David de Arahal",
+  "performers": "Sandra Carrasco (cante); David de Arahal (guitar); Lito Máñez (percussion)",
+  "programme": "",
+  "note": "Andalucía Flamenca",
+  "note_es": "Andalucía Flamenca",
+  "status": "",
+  "url": "https://cndm.inaem.gob.es/node/23809"
  },
  {
   "id": "2027-03-20-auditori-cndm-bach-vermut-thomas-ospital",
@@ -2317,7 +2349,7 @@
   "note": "Bach Vermut organ series",
   "note_es": "Ciclo de órgano Bach Vermut",
   "status": "",
-  "url": "https://cndm.inaem.gob.es/"
+  "url": "https://cndm.inaem.gob.es/node/23847"
  },
  {
   "id": "2027-03-21-auditori-ocne-descubre-02",
@@ -2349,6 +2381,6 @@
   "note": "",
   "note_es": "",
   "status": "",
-  "url": "https://cndm.inaem.gob.es/"
+  "url": "https://cndm.inaem.gob.es/node/23804"
  }
 ]
