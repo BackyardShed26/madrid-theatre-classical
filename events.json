@@ -112,22 +112,6 @@
   "url": "https://www.cdcm.madrid/teatroscanal/espectaculo/cibeles-ritual"
  },
  {
-  "id": "2026-12-10-centro-d-tierra-bendita",
-  "date": "2026-12-10",
-  "end_date": "2026-12-23",
-  "kind": "run",
-  "time": "various",
-  "venue": "Centro Danza Matadero",
-  "category": "flamenco",
-  "title": "Tierra bendita",
-  "performers": "Ballet Flamenco de Andalucía; Patricia Guerrero (choreography)",
-  "programme": "",
-  "note": "10–13, 17–20, 22, 23 Dec · Nave 11 · sold out",
-  "note_es": "10–13, 17–20, 22, 23 dic. · Nave 11 · entradas agotadas",
-  "status": "sold_out",
-  "url": "https://www.centrodanzamatadero.es/actividades/ballet-flamenco-de-andalucia-0"
- },
- {
   "id": "2026-12-12-teatro-l-el-cascanueces-the-nutcracker",
   "date": "2026-12-12",
   "end_date": "2027-01-25",
@@ -174,38 +158,6 @@
   "note_es": "Versión familiar · Sala Tirso de Molina",
   "status": "",
   "url": "https://teatroclasico.inaem.gob.es/"
- },
- {
-  "id": "2026-12-23-auditorio-atlantida-el-mesias",
-  "date": "2026-12-23",
-  "end_date": null,
-  "kind": "concert",
-  "time": "19:30",
-  "venue": "Auditorio Nacional – Sala de Cámara",
-  "category": "choral",
-  "title": "Atlántida Chamber Orchestra: El Mesías – Grandes coros y arias",
-  "performers": "Atlántida Chamber Orchestra & Choir; Alexandra Zamfira (soprano); Congyu Wang (piano); Manuel Tévar (conductor)",
-  "programme": "Haydn: Symphony No. 1; Piano Concerto No. 11; Handel: selections from Messiah",
-  "note": "",
-  "note_es": "",
-  "status": "",
-  "url": "https://auditorionacional.inaem.gob.es/es/programacion/atlantida-chamber-orchestra-el-mesias-grandes-coros-y-arias"
- },
- {
-  "id": "2026-12-23-auditorio-excelentia-el-mesias",
-  "date": "2026-12-23",
-  "end_date": null,
-  "kind": "concert",
-  "time": "19:30",
-  "venue": "Auditorio Nacional – Sala Sinfónica",
-  "category": "choral",
-  "title": "Excelentia: El Mesías de Händel",
-  "performers": "Sociedad Coral Excelentia de Madrid; Orquesta Clásica Santa Cecilia; Kynan Johns (conductor)",
-  "programme": "Handel: Messiah",
-  "note": "",
-  "note_es": "",
-  "status": "",
-  "url": "https://auditorionacional.inaem.gob.es/es/programacion/excelentia-el-mesias-de-handel-3"
  },
  {
   "id": "2026-12-24-teatro-r-concierto-de-navidad",
@@ -558,6 +510,22 @@
   "note_es": "14 ene. – 7 feb. · mar.–sáb. 19:00, dom. 18:30 · Sala Juan de la Cruz",
   "status": "",
   "url": "https://www.teatroabadia.com/espectaculo/el-circulo-de-tiza-caucasiano/"
+ },
+ {
+  "id": "2027-01-14-teatros-un-esclavo-un-siervo-un-amigo",
+  "date": "2027-01-14",
+  "end_date": "2027-01-24",
+  "kind": "run",
+  "time": "various",
+  "venue": "Teatros del Canal",
+  "category": "theatre",
+  "title": "Un esclavo, un siervo, un amigo",
+  "performers": "Félix Estaire (text & direction); Chani Martín Peña",
+  "programme": "",
+  "note": "14–24 Jan · Tue–Sat 18:30, Sun 17:00 · Sala Negra",
+  "note_es": "14–24 ene. · mar.–sáb. 18:30, dom. 17:00 · Sala Negra",
+  "status": "",
+  "url": "https://www.cdcm.madrid/teatroscanal/espectaculo/felix-estaire-0"
  },
  {
   "id": "2027-01-15-auditori-cndm-leticia-moreno-edicson-ruiz-gonzalo",
@@ -1152,6 +1120,22 @@
   "url": "https://cndm.inaem.gob.es/node/23805"
  },
  {
+  "id": "2027-01-30-teatros-la-herencia",
+  "date": "2027-01-30",
+  "end_date": "2027-02-06",
+  "kind": "run",
+  "time": "various",
+  "venue": "Teatros del Canal",
+  "category": "theatre",
+  "title": "La herencia",
+  "performers": "Matthew López (text); Josep Maria Mestres (director)",
+  "programme": "",
+  "note": "30, 31 Jan; 3–6 Feb · times TBC",
+  "note_es": "30, 31 ene.; 3–6 feb. · horarios por confirmar",
+  "status": "",
+  "url": "https://www.cdcm.madrid/teatroscanal/espectaculo/matthew-lopez-dir-josep-maria-mestres"
+ },
+ {
   "id": "2027-02-01-teatro-l-el-lago-de-los-cisnes-swan-lake",
   "date": "2027-02-01",
   "end_date": "2027-02-21",
@@ -1536,6 +1520,22 @@
   "url": "https://cndm.inaem.gob.es/node/23837"
  },
  {
+  "id": "2027-02-16-auditori-fundacion-scherzo-yulianna-avdeeva",
+  "date": "2027-02-16",
+  "end_date": null,
+  "kind": "concert",
+  "time": "19:30",
+  "venue": "Auditorio Nacional – Sala Sinfónica",
+  "category": "chamber",
+  "title": "Fundación Scherzo: Yulianna Avdeeva",
+  "performers": "Yulianna Avdeeva (piano)",
+  "programme": "Bach: Chromatic Fantasy and Fugue BWV 903 · Beethoven: Fantasia Op. 77; Sonata No. 23 \"Appassionata\" · Ravel: Pavane pour une infante défunte; Valses nobles et sentimentales; La Valse",
+  "note": "Grandes Intérpretes series",
+  "note_es": "Ciclo Grandes Intérpretes",
+  "status": "",
+  "url": "https://auditorionacional.inaem.gob.es/es/programacion/fundacion-scherzo-yulianna-avdeeva-1"
+ },
+ {
   "id": "2027-02-16-teatro-c-el-lago-de-los-cisnes-swan-lake",
   "date": "2027-02-16",
   "end_date": "2027-02-21",
@@ -1614,6 +1614,22 @@
   "note_es": "18 feb. – 4 abr. · mar.–sáb. 19:00, dom. 18:30 · Sala Juan de la Cruz",
   "status": "",
   "url": "https://www.teatroabadia.com/espectaculo/la-interprete/"
+ },
+ {
+  "id": "2027-02-18-teatros-lo-niego-me-niego-reniego-para-acabar-a-tiro-limpio",
+  "date": "2027-02-18",
+  "end_date": "2027-02-28",
+  "kind": "run",
+  "time": "various",
+  "venue": "Teatros del Canal",
+  "category": "theatre",
+  "title": "Lo niego, me niego, reniego (para acabar a tiro limpio)",
+  "performers": "Jesús Campos García (text & direction); Descalzos Producciones; Manuel Galiana",
+  "programme": "",
+  "note": "18–28 Feb · times TBC",
+  "note_es": "18–28 feb. · horarios por confirmar",
+  "status": "",
+  "url": "https://www.cdcm.madrid/teatroscanal/espectaculo/jesus-campos-garcia-0"
  },
  {
   "id": "2027-02-19-auditori-cndm-benjamin-alard",
@@ -1774,6 +1790,22 @@
   "note_es": "24, 25 feb. 20:00; 26 feb. 19:00 y 21:00",
   "status": "",
   "url": "https://www.teatroreal.es/es/espectaculo/maria-moreno-y-benito-bernal"
+ },
+ {
+  "id": "2027-02-24-teatros-los-ojos-de-la-noche",
+  "date": "2027-02-24",
+  "end_date": "2027-03-07",
+  "kind": "run",
+  "time": "various",
+  "venue": "Teatros del Canal",
+  "category": "theatre",
+  "title": "Los ojos de la noche",
+  "performers": "Paloma Pedrero",
+  "programme": "",
+  "note": "24 Feb – 7 Mar · times TBC",
+  "note_es": "24 feb. – 7 mar. · horarios por confirmar",
+  "status": "",
+  "url": "https://www.cdcm.madrid/teatroscanal/espectaculo/paloma-pedrero"
  },
  {
   "id": "2027-02-25-auditori-cndm-universo-barroco-per-monsieur-pisen",
@@ -2382,5 +2414,21 @@
   "note_es": "",
   "status": "",
   "url": "https://cndm.inaem.gob.es/node/23804"
+ },
+ {
+  "id": "2027-03-24-teatros-el-trabajo",
+  "date": "2027-03-24",
+  "end_date": "2027-03-27",
+  "kind": "run",
+  "time": "various",
+  "venue": "Teatros del Canal",
+  "category": "theatre",
+  "title": "El trabajo",
+  "performers": "Federico León (text & direction)",
+  "programme": "",
+  "note": "24–27 Mar · times TBC",
+  "note_es": "24–27 mar. · horarios por confirmar",
+  "status": "",
+  "url": "https://www.cdcm.madrid/teatroscanal/espectaculo/federico-leon"
  }
 ]
