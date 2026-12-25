@@ -160,22 +160,6 @@
   "url": "https://teatroclasico.inaem.gob.es/"
  },
  {
-  "id": "2026-12-24-teatro-r-concierto-de-navidad",
-  "date": "2026-12-24",
-  "end_date": null,
-  "kind": "concert",
-  "time": "12:00",
-  "venue": "Teatro Real",
-  "category": "orchestral",
-  "title": "Concierto de Navidad",
-  "performers": "",
-  "programme": "",
-  "note": "",
-  "note_es": "",
-  "status": "",
-  "url": "https://www.teatroreal.es/es/espectaculo/concierto-navidad-0"
- },
- {
   "id": "2026-12-26-auditorio-atlantida-ainhoa-arteta",
   "date": "2026-12-26",
   "end_date": null,
@@ -1566,6 +1550,22 @@
   "note_es": "Liceo de Cámara XXI",
   "status": "",
   "url": "https://cndm.inaem.gob.es/node/23868"
+ },
+ {
+  "id": "2027-02-17-condeduq-ibermusica-urrestarazu-lenzin",
+  "date": "2027-02-17",
+  "end_date": null,
+  "kind": "concert",
+  "time": "20:00",
+  "venue": "CondeDuque – Auditorio",
+  "category": "chamber",
+  "title": "Ibermúsica: Elisa Urrestarazu & Cornelia Lenzin",
+  "performers": "Elisa Urrestarazu (saxophone); Cornelia Lenzin (piano)",
+  "programme": "Debussy: Rapsodie · Jesús Torres: Silentium Amoris · Erkoreka: Duduk I · Inés Badalo: Antophila · Mayu Hirano: Narcisse en eaux troubles · Ana Beyron: new work (world premiere, Ibermúsica commission)",
+  "note": "Ibermúsica chamber series · Auditorio, Centro de Cultura Contemporánea CondeDuque",
+  "note_es": "Ciclo de cámara de Ibermúsica · Auditorio del Centro de Cultura Contemporánea CondeDuque",
+  "status": "",
+  "url": "https://www.ibermusica.es/es/concierto/335/elisa-urrestarazu-y-cornelia-lenzin"
  },
  {
   "id": "2027-02-18-auditori-orquesta-sinfonica-de-madrid-elim-chan",
