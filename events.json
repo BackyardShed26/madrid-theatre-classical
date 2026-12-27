@@ -160,22 +160,6 @@
   "url": "https://teatroclasico.inaem.gob.es/"
  },
  {
-  "id": "2026-12-26-auditorio-atlantida-ainhoa-arteta",
-  "date": "2026-12-26",
-  "end_date": null,
-  "kind": "concert",
-  "time": "11:30",
-  "venue": "Auditorio Nacional – Sala Sinfónica",
-  "category": "orchestral",
-  "title": "Atlántida Chamber Orchestra: Ainhoa Arteta – Concierto de Navidad",
-  "performers": "Atlántida Chamber Orchestra; Ainhoa Arteta (soprano); Jasper Chang (violin); Manuel Tévar (conductor)",
-  "programme": "Saint-Saëns: Introduction and Rondo Capriccioso; R. Strauss: Four Last Songs; Tchaikovsky: Swan Lake suite",
-  "note": "",
-  "note_es": "",
-  "status": "",
-  "url": "https://auditorionacional.inaem.gob.es/es/programacion/atlantida-chamber-orchestra-ainhoa-arteta-concierto-de-navidad"
- },
- {
   "id": "2026-12-27-teatro-r-domingos-de-camara-iii",
   "date": "2026-12-27",
   "end_date": null,
@@ -840,12 +824,12 @@
   "venue": "Teatro de la Comedia",
   "category": "theatre",
   "title": "Guitón Onofre. El pícaro perdido",
-  "performers": "Gregorio González · dir. Luis d’Ors",
-  "programme": "",
-  "note": "Sala Tirso de Molina",
-  "note_es": "Sala Tirso de Molina",
+  "performers": "Compañía Nacional de Teatro Clásico; Pepe Viyuela, Sara Águeda; Luis d’Ors (director)",
+  "programme": "Adaptation by Bernardo Sánchez & Pepe Viyuela of Gregorio González’s 1604 picaresque novel",
+  "note": "Sala Tirso de Molina · 21 Jan – 21 Feb · Tue–Sun 18:00; also Sun 31 Jan & 14 Feb 12:00",
+  "note_es": "Sala Tirso de Molina · 21 ene. – 21 feb. · mar.–dom. 18:00; también dom. 31 ene. y 14 feb. 12:00",
   "status": "",
-  "url": "https://teatroclasico.inaem.gob.es/"
+  "url": "https://teatroclasico.inaem.gob.es/2026/05/21/guiton-onofre-el-picaro-perdido/"
  },
  {
   "id": "2027-01-21-teatro-e-las-cartas-boca-abajo",
@@ -1808,6 +1792,22 @@
   "url": "https://cndm.inaem.gob.es/node/23778"
  },
  {
+  "id": "2027-02-22-museo-re-cndm-cuarteto-diotima-arcangel",
+  "date": "2027-02-22",
+  "end_date": null,
+  "kind": "concert",
+  "time": "19:30",
+  "venue": "Museo Reina Sofía – Auditorio 400",
+  "category": "chamber",
+  "title": "CNDM Series 20/21: Cuarteto Diotima & Arcángel",
+  "performers": "Cuarteto Diotima; Arcángel (cante)",
+  "programme": "Sotelo: Audéeis · Unsuk Chin: ParaMetaString · Sotelo: Virgen de las nubes (Spanish premiere) · Debussy: String Quartet",
+  "note": "Free entry",
+  "note_es": "Entrada libre",
+  "status": "",
+  "url": "https://cndm.inaem.gob.es/node/23854"
+ },
+ {
   "id": "2027-02-23-auditori-ocne-satelites-12-la-historia-del-soldad",
   "date": "2027-02-23",
   "end_date": null,
@@ -2394,10 +2394,10 @@
   "title": "José Mercé: Luz de Mercé",
   "performers": "José Mercé",
   "programme": "",
-  "note": "",
-  "note_es": "",
+  "note": "Sala Principal",
+  "note_es": "Sala Principal",
   "status": "",
-  "url": "https://tickets.teatroreal.es/selection/event/date?productId=10230370413376"
+  "url": "https://www.teatroreal.es/es/espectaculo/jose-merce"
  },
  {
   "id": "2027-03-17-auditori-cndm-fazil-say-ecos-del-bosforo",
@@ -2560,6 +2560,22 @@
   "url": "https://cndm.inaem.gob.es/node/23804"
  },
  {
+  "id": "2027-03-23-teatros-versos-en-libertad",
+  "date": "2027-03-23",
+  "end_date": "2027-03-24",
+  "kind": "run",
+  "time": "20:00",
+  "venue": "Teatros del Canal",
+  "category": "theatre",
+  "title": "María Galiana: Versos en libertad",
+  "performers": "María Galiana; Luis Santana (baritone); Víctor Carbajo (piano)",
+  "programme": "Poetry-and-music recital on the Generation of ’27, by Luis Santana (world premiere)",
+  "note": "23, 24 Mar · 20:00 · Sala Roja",
+  "note_es": "23, 24 mar. · 20:00 · Sala Roja",
+  "status": "",
+  "url": "https://www.cdcm.madrid/teatroscanal/espectaculo/maria-galiana"
+ },
+ {
   "id": "2027-03-24-teatros-el-trabajo",
   "date": "2027-03-24",
   "end_date": "2027-03-27",
@@ -2574,5 +2590,21 @@
   "note_es": "24–27 mar. · horarios por confirmar",
   "status": "",
   "url": "https://www.cdcm.madrid/teatroscanal/espectaculo/federico-leon"
+ },
+ {
+  "id": "2027-03-25-teatros-mujeres-y-hombres-del-27",
+  "date": "2027-03-25",
+  "end_date": "2027-03-26",
+  "kind": "run",
+  "time": "20:00",
+  "venue": "Teatros del Canal",
+  "category": "theatre",
+  "title": "Juan Echanove: Mujeres y hombres del 27",
+  "performers": "Juan Echanove; Luis Santana (baritone); Víctor Carbajo (piano)",
+  "programme": "Poetry-and-music recital on the Generation of ’27 and Las Sinsombrero, by Luis Santana",
+  "note": "25, 26 Mar · 20:00 · Sala Roja",
+  "note_es": "25, 26 mar. · 20:00 · Sala Roja",
+  "status": "",
+  "url": "https://www.cdcm.madrid/teatroscanal/espectaculo/juan-echanove"
  }
 ]
