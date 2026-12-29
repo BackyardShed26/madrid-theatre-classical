@@ -104,12 +104,12 @@
   "venue": "Teatro de la Comedia",
   "category": "theatre",
   "title": "Hamlet",
-  "performers": "Shakespeare · dir. Patricia Rodríguez",
+  "performers": "Compañía Nacional de Teatro Clásico · Shakespeare · dir. Patricia Rodríguez",
   "programme": "",
-  "note": "Family version · Sala Tirso de Molina",
-  "note_es": "Versión familiar · Sala Tirso de Molina",
+  "note": "Family version · Sala Tirso de Molina · Tue–Sun 18:00; Sun also 12:00",
+  "note_es": "Versión familiar · Sala Tirso de Molina · mar.–dom. 18:00; dom. también 12:00",
   "status": "",
-  "url": "https://teatroclasico.inaem.gob.es/"
+  "url": "https://teatroclasico.inaem.gob.es/2026/05/21/hamlet-2/"
  },
  {
   "id": "2026-12-29-teatro-v-oniro",
@@ -216,12 +216,12 @@
   "venue": "Teatro de la Comedia",
   "category": "theatre",
   "title": "Farra",
-  "performers": "Lope de Vega, Agustín de Rojas, María de Zayas and others · dir. Lucas Escobedo",
+  "performers": "Compañía Nacional de Teatro Clásico · Lope de Vega, Agustín de Rojas, María de Zayas and others · dir. Lucas Escobedo",
   "programme": "",
-  "note": "Family show · Sala Principal",
-  "note_es": "Para toda la familia · Sala Principal",
+  "note": "Family show (6+) · Sala Principal · Tue–Sat 20:00, Sun 12:00",
+  "note_es": "Para toda la familia (+6) · Sala Principal · mar.–sáb. 20:00, dom. 12:00",
   "status": "",
-  "url": "https://teatroclasico.inaem.gob.es/"
+  "url": "https://teatroclasico.inaem.gob.es/2026/05/21/farra-3/"
  },
  {
   "id": "2027-01-07-teatro-r-fedora",
@@ -1176,12 +1176,12 @@
   "venue": "Teatro de la Comedia",
   "category": "theatre",
   "title": "El anzuelo de Indias",
-  "performers": "after Lope de Vega · dir. Mario Vega",
+  "performers": "Compañía Nacional de Teatro Clásico · after Lope de Vega · dir. Mario Vega",
   "programme": "",
-  "note": "Sala Principal",
-  "note_es": "Sala Principal",
+  "note": "Sala Principal · Tue–Sun 20:00",
+  "note_es": "Sala Principal · mar.–dom. 20:00",
   "status": "",
-  "url": "https://teatroclasico.inaem.gob.es/"
+  "url": "https://teatroclasico.inaem.gob.es/2026/05/21/el-anzuelo-de-indias/"
  },
  {
   "id": "2027-02-04-teatro-e-sara-baras-infinita",
@@ -2008,12 +2008,12 @@
   "venue": "Teatro de la Comedia",
   "category": "theatre",
   "title": "Tinta y mujer, el oro de un siglo",
-  "performers": "Aurora Parrilla · dir. David Boceta",
+  "performers": "Compañía Nacional de Teatro Clásico · Aurora Parrilla · dir. David Boceta",
   "programme": "",
-  "note": "Sala Tirso de Molina",
-  "note_es": "Sala Tirso de Molina",
+  "note": "Sala Tirso de Molina · Wed–Sun 18:00; also Sun 14 Mar 12:00",
+  "note_es": "Sala Tirso de Molina · miér.–dom. 18:00; también dom. 14 mar. 12:00",
   "status": "",
-  "url": "https://teatroclasico.inaem.gob.es/"
+  "url": "https://teatroclasico.inaem.gob.es/2026/05/21/tinta-y-mujer-el-oro-de-un-siglo/"
  },
  {
   "id": "2027-03-06-auditori-ibermusica-vienna-boys-choir",
@@ -2414,6 +2414,22 @@
   "note_es": "Sala principal · 18 mar. – 2 may. · 19:00",
   "status": "",
   "url": "https://www.teatroespanol.es/7-minutos"
+ },
+ {
+  "id": "2027-03-18-teatro-d-el-amor-enamorado",
+  "date": "2027-03-18",
+  "end_date": "2027-05-09",
+  "kind": "run",
+  "time": "various",
+  "venue": "Teatro de la Comedia",
+  "category": "theatre",
+  "title": "El amor enamorado",
+  "performers": "Joven Compañía Nacional de Teatro Clásico · Lope de Vega · dir. Marta Pazos",
+  "programme": "Version by Brenda Escobedo",
+  "note": "Sala Principal · 18 Mar – 9 May · Tue–Sun 20:00 · accessible performances 26 & 27 Mar",
+  "note_es": "Sala Principal · 18 mar. – 9 may. · mar.–dom. 20:00 · funciones accesibles 26 y 27 mar.",
+  "status": "",
+  "url": "https://teatroclasico.inaem.gob.es/2026/05/21/el-amor-enamorado/"
  },
  {
   "id": "2027-03-18-teatro-e-el-solitario",
