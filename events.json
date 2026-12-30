@@ -288,6 +288,22 @@
   "url": "https://cndm.inaem.gob.es/node/23776"
  },
  {
+  "id": "2027-01-08-teatro-d-cartas-no-escritas",
+  "date": "2027-01-08",
+  "end_date": "2027-01-10",
+  "kind": "run",
+  "time": "various",
+  "venue": "Teatro de la Abadía",
+  "category": "theatre",
+  "title": "Cartas no escritas",
+  "performers": "David Geselson (direction); David Geselson, Nathalie Poza, Pablo Rosal; Valentin Mussou (cello)",
+  "programme": "Text by David Geselson & Pablo Rosal",
+  "note": "8–10 Jan · Fri–Sat 20:00, Sun 19:30 · Sala José Luis Alonso",
+  "note_es": "8–10 ene. · vie.–sáb. 20:00, dom. 19:30 · Sala José Luis Alonso",
+  "status": "",
+  "url": "https://www.teatroabadia.com/espectaculo/cartas-no-escritas/"
+ },
+ {
   "id": "2027-01-09-auditori-cndm-julia-fischer-quartet-amihai-grosz",
   "date": "2027-01-09",
   "end_date": null,
@@ -606,6 +622,22 @@
   "note_es": "Zarzuela barroca · estreno en tiempos modernos",
   "status": "",
   "url": "https://cndm.inaem.gob.es/node/23803"
+ },
+ {
+  "id": "2027-01-18-museo-re-cndm-ricardo-descalzo",
+  "date": "2027-01-18",
+  "end_date": null,
+  "kind": "concert",
+  "time": "19:30",
+  "venue": "Museo Reina Sofía – Auditorio 400",
+  "category": "chamber",
+  "title": "CNDM Series 20/21: Ricardo Descalzo",
+  "performers": "Ricardo Descalzo (piano)",
+  "programme": "\"Una historia apócrifa del minimalismo\": Adams: China Gates · Cage: Mysterious Adventure · Glass: Études 3 & 9 · Descalzo: Living Automata (world premiere, CNDM commission) · works by Bärtsch, Tanaka, Nahre Sol, Peduto, Rani, Frahm, Cerrone, Carro",
+  "note": "Free entry",
+  "note_es": "Entrada libre",
+  "status": "",
+  "url": "https://cndm.inaem.gob.es/node/23852"
  },
  {
   "id": "2027-01-18-auditori-joven-orquesta-nacional-de-espana-jonde",
