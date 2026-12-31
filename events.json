@@ -32,22 +32,6 @@
   "url": "https://www.teatroabadia.com/espectaculo/largo-viaje-hacia-la-noche-2/"
  },
  {
-  "id": "2026-12-05-teatros--a-puerta-cerrada",
-  "date": "2026-12-05",
-  "end_date": "2026-12-30",
-  "kind": "run",
-  "time": "various",
-  "venue": "Teatros del Canal",
-  "category": "theatre",
-  "title": "A puerta cerrada",
-  "performers": "Sartre · dir. Ainhoa Amestoy · Isabel Ordaz, Pere Ponce, Olivia Molina, Jesús Asensi",
-  "programme": "",
-  "note": "",
-  "note_es": "",
-  "status": "",
-  "url": "https://www.cdcm.madrid/teatroscanal/espectaculo/jean-paul-sartre-direccion-ainhoa-amestoy"
- },
- {
   "id": "2026-12-09-teatros--cibeles-el-ritual",
   "date": "2026-12-09",
   "end_date": "2027-01-03",
@@ -2590,5 +2574,37 @@
   "note_es": "25, 26 mar. · 20:00 · Sala Roja",
   "status": "",
   "url": "https://www.cdcm.madrid/teatroscanal/espectaculo/juan-echanove"
+ },
+ {
+  "id": "2027-03-30-teatro-d-la-lontananza-albeniz",
+  "date": "2027-03-30",
+  "end_date": null,
+  "kind": "concert",
+  "time": "19:30",
+  "venue": "Teatro de la Zarzuela",
+  "category": "chamber",
+  "title": "La lontananza: Albéniz",
+  "performers": "Laura Brasó (soprano); Rubén Fernández Aguirre (piano)",
+  "programme": "Isaac Albéniz",
+  "note": "Albéniz song recital",
+  "note_es": "Recital de canciones de Albéniz",
+  "status": "",
+  "url": "https://teatrodelazarzuela.inaem.gob.es/es/temporada/conciertos-2026-2027"
+ },
+ {
+  "id": "2027-03-31-teatro-r-la-gioconda",
+  "date": "2027-03-31",
+  "end_date": "2027-04-03",
+  "kind": "run",
+  "time": "various",
+  "venue": "Teatro Real",
+  "category": "opera",
+  "title": "La Gioconda (concert version)",
+  "performers": "Marco Armiliato (conductor); Anna Netrebko; Yusif Eyvazov; Luca Salsi; Eve-Maude Hubeaux; Simon Lim; Lucile Richardot; Coro y Orquesta Titulares del Teatro Real; Pequeños Cantores de la ORCAM",
+  "programme": "Ponchielli",
+  "note": "Concert version · 31 Mar, 3 Apr · 19:30",
+  "note_es": "Versión de concierto · 31 mar., 3 abr. · 19:30",
+  "status": "",
+  "url": "https://www.teatroreal.es/en/show/gioconda"
  }
 ]
