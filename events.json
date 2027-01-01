@@ -112,22 +112,6 @@
   "url": "https://dramatico.inaem.gob.es/en/centro-dramatico-nacional-presenta-temporada-desde-el-drama-al-futuro/"
  },
  {
-  "id": "2026-12-31-teatro-r-beethoven-ninth-symphony-200th-anniversa",
-  "date": "2026-12-31",
-  "end_date": null,
-  "kind": "concert",
-  "time": "12:00",
-  "venue": "Teatro Real",
-  "category": "orchestral",
-  "title": "Beethoven: Ninth Symphony (200th anniversary)",
-  "performers": "",
-  "programme": "Beethoven: Symphony No. 9",
-  "note": "",
-  "note_es": "",
-  "status": "",
-  "url": "https://www.teatroreal.es/es/espectaculo/novena-sinfonia-beethoven-200-aniversario-beethoven"
- },
- {
   "id": "2027-01-01-teatro-r-concierto-de-ano-nuevo",
   "date": "2027-01-01",
   "end_date": null,
@@ -144,6 +128,22 @@
   "url": "https://www.teatroreal.es/es/espectaculo/concierto-ano-nuevo-5"
  },
  {
+  "id": "2027-01-02-auditori-hispania-concertalia-vienna-new-year-concert-in-ma",
+  "date": "2027-01-02",
+  "end_date": null,
+  "kind": "concert",
+  "time": "12:00",
+  "venue": "Auditorio Nacional – Sala Sinfónica",
+  "category": "orchestral",
+  "title": "Hispania Concertalia: Vienna New Year Concert in Madrid",
+  "performers": "Philharmonic Ensemble (members of the Vienna Philharmonic)",
+  "programme": "Johann Strauss II: Die Fledermaus overture, waltzes and polkas; Blue Danube, Radetzky March",
+  "note": "Matinée · also 3 Jan 19:30",
+  "note_es": "Matinal · también el 3 ene. a las 19:30",
+  "status": "",
+  "url": "https://auditorionacional.inaem.gob.es/es/programacion/hispania-concertalia-concierto-de-ano-nuevo-de-viena-en-madrid"
+ },
+ {
   "id": "2027-01-03-teatro-d-concierto-de-ano-nuevo-la-zarzuela-y-sus",
   "date": "2027-01-03",
   "end_date": null,
@@ -158,6 +158,22 @@
   "note_es": "",
   "status": "",
   "url": "https://teatrodelazarzuela.inaem.gob.es/es/temporada/conciertos-2026-2027/la-zarzuela-y-sus-paladines"
+ },
+ {
+  "id": "2027-01-03-auditori-hispania-concertalia-vienna-new-year-concert-in-ma",
+  "date": "2027-01-03",
+  "end_date": null,
+  "kind": "concert",
+  "time": "19:30",
+  "venue": "Auditorio Nacional – Sala Sinfónica",
+  "category": "orchestral",
+  "title": "Hispania Concertalia: Vienna New Year Concert in Madrid",
+  "performers": "Philharmonic Ensemble (members of the Vienna Philharmonic)",
+  "programme": "Johann Strauss II: waltzes, polkas and marches",
+  "note": "",
+  "note_es": "",
+  "status": "",
+  "url": "https://auditorionacional.inaem.gob.es/es/programacion/hispania-concertalia-concierto-de-ano-nuevo-de-viena-en-madrid-1"
  },
  {
   "id": "2027-01-05-teatro-r-concierto-de-reyes",
@@ -304,6 +320,22 @@
   "url": "https://cndm.inaem.gob.es/node/23867"
  },
  {
+  "id": "2027-01-10-auditori-xxvi-gran-gala-solidaria-de-zarzuela-de-ano-nuevo",
+  "date": "2027-01-10",
+  "end_date": null,
+  "kind": "concert",
+  "time": "12:00",
+  "venue": "Auditorio Nacional – Sala Sinfónica",
+  "category": "zarzuela",
+  "title": "XXVI Gran Gala Solidaria de Zarzuela de Año Nuevo",
+  "performers": "Ainhoa Arteta, Ruth Iniesta, Graciela Moncloa, Francesco Pío Galasso, Carlos Moreno, Antonio Vázquez, Juan Jesús Rodríguez, Andrés del Pino, Simón Orfila, Juanma Cifuentes, Joana Jiménez; Orquesta Sinfónica UCAM; Borja Quintas (conductor)",
+  "programme": "Zarzuela and opera excerpts: Chapí, Guerrero, Lehár, Bizet, Sorozábal and more",
+  "note": "Charity New Year zarzuela gala",
+  "note_es": "Gala solidaria de zarzuela de Año Nuevo",
+  "status": "",
+  "url": "https://auditorionacional.inaem.gob.es/es/programacion/xxvi-gran-gala-solidaria-de-zarzuela-de-ano-nuevo"
+ },
+ {
   "id": "2027-01-10-auditori-ibermusica-philharmonia-orchestra",
   "date": "2027-01-10",
   "end_date": null,
@@ -365,7 +397,7 @@
   "note": "OCNE Satélites chamber series",
   "note_es": "Ciclo de cámara Satélites de la OCNE",
   "status": "",
-  "url": "https://ocne.inaem.gob.es/"
+  "url": "https://auditorionacional.inaem.gob.es/es/programacion/ocne-satelite-09-nanita-nana"
  },
  {
   "id": "2027-01-12-teatros--rafael-de-leon-el-otro-del-27",
@@ -493,7 +525,7 @@
   "note": "",
   "note_es": "",
   "status": "",
-  "url": "https://ocne.inaem.gob.es/"
+  "url": "https://auditorionacional.inaem.gob.es/es/programacion/ocne-sinfonico-10-4"
  },
  {
   "id": "2027-01-15-teatro-r-compania-nacional-de-danza",
@@ -557,7 +589,23 @@
   "note": "",
   "note_es": "",
   "status": "",
-  "url": "https://ocne.inaem.gob.es/"
+  "url": "https://auditorionacional.inaem.gob.es/es/programacion/ocne-sinfonico-10-4"
+ },
+ {
+  "id": "2027-01-17-auditori-camerata-musicalis-haydn-vs-mozart",
+  "date": "2027-01-17",
+  "end_date": null,
+  "kind": "concert",
+  "time": "11:30",
+  "venue": "Auditorio Nacional – Sala de Cámara",
+  "category": "orchestral",
+  "title": "Camerata Musicalis: Haydn vs Mozart",
+  "performers": "Orquesta Camerata Musicalis; Edgar Martín Jiménez (conductor)",
+  "programme": "Haydn, Mozart",
+  "note": "“Mucho más que un concierto” series",
+  "note_es": "Ciclo «Mucho más que un concierto»",
+  "status": "",
+  "url": "https://auditorionacional.inaem.gob.es/es/programacion/orquesta-camerata-musicalis-mucho-mas-que-un-concierto-haydn-vs-mozart"
  },
  {
   "id": "2027-01-17-auditori-ocne-sinfonico-10",
@@ -573,7 +621,7 @@
   "note": "",
   "note_es": "",
   "status": "",
-  "url": "https://ocne.inaem.gob.es/"
+  "url": "https://auditorionacional.inaem.gob.es/es/programacion/ocne-sinfonico-10-4"
  },
  {
   "id": "2027-01-17-teatro-r-domingos-de-camara-ii",
@@ -685,7 +733,23 @@
   "note": "OCNE Satélites chamber series",
   "note_es": "Ciclo de cámara Satélites de la OCNE",
   "status": "",
-  "url": "https://ocne.inaem.gob.es/"
+  "url": "https://auditorionacional.inaem.gob.es/es/programacion/ocne-satelite-10-contrastes-polifonia-espanola-para-voces-blancas"
+ },
+ {
+  "id": "2027-01-20-auditori-excelentia-beethoven-emperor-pastoral",
+  "date": "2027-01-20",
+  "end_date": null,
+  "kind": "concert",
+  "time": "19:30",
+  "venue": "Auditorio Nacional – Sala Sinfónica",
+  "category": "orchestral",
+  "title": "Excelentia: Beethoven “Emperor” & “Pastoral”",
+  "performers": "Orquesta Clásica Santa Cecilia; Federico Colli (piano)",
+  "programme": "Cherubini: Médée overture · Beethoven: Piano Concerto No. 5 “Emperor”; Symphony No. 6 “Pastoral”",
+  "note": "",
+  "note_es": "",
+  "status": "",
+  "url": "https://auditorionacional.inaem.gob.es/es/programacion/excelentia-emperador-beethoven-y-201cpastoral201d"
  },
  {
   "id": "2027-01-20-teatro-m-club-carino",
@@ -845,7 +909,7 @@
   "note": "",
   "note_es": "",
   "status": "",
-  "url": "https://ocne.inaem.gob.es/"
+  "url": "https://auditorionacional.inaem.gob.es/es/programacion/ocne-sinfonico-11-4"
  },
  {
   "id": "2027-01-23-teatro-r-ermonela-jaho",
@@ -877,7 +941,7 @@
   "note": "",
   "note_es": "",
   "status": "",
-  "url": "https://ocne.inaem.gob.es/"
+  "url": "https://auditorionacional.inaem.gob.es/es/programacion/ocne-sinfonico-11-4"
  },
  {
   "id": "2027-01-24-auditori-ocne-sinfonico-11",
@@ -893,7 +957,7 @@
   "note": "",
   "note_es": "",
   "status": "",
-  "url": "https://ocne.inaem.gob.es/"
+  "url": "https://auditorionacional.inaem.gob.es/es/programacion/ocne-sinfonico-11-4"
  },
  {
   "id": "2027-01-24-teatro-d-ciclo-de-lied-anna-lucia-richter-gerold",
@@ -957,7 +1021,23 @@
   "note": "",
   "note_es": "",
   "status": "",
-  "url": "https://auditorionacional.inaem.gob.es/es/programacion"
+  "url": "https://auditorionacional.inaem.gob.es/es/programacion/orcam-sinfonico-5-evocacion"
+ },
+ {
+  "id": "2027-01-26-auditori-la-filarmonica-wiener-symphoniker-rudolf-buchbinde",
+  "date": "2027-01-26",
+  "end_date": null,
+  "kind": "concert",
+  "time": "19:30",
+  "venue": "Auditorio Nacional – Sala Sinfónica",
+  "category": "orchestral",
+  "title": "La Filarmónica: Wiener Symphoniker & Rudolf Buchbinder",
+  "performers": "Wiener Symphoniker (Vienna Symphony Orchestra); Petr Popelka (conductor); Rudolf Buchbinder (piano)",
+  "programme": "Beethoven: Piano Concerto No. 4; Symphony No. 3 “Eroica”",
+  "note": "",
+  "note_es": "",
+  "status": "",
+  "url": "https://auditorionacional.inaem.gob.es/es/programacion/la-filarmonica-heroica-de-beethoven-1"
  },
  {
   "id": "2027-01-26-auditori-ocne-satelites-11-lumina-natalis-maestro",
@@ -973,7 +1053,7 @@
   "note": "OCNE Satélites chamber series",
   "note_es": "Ciclo de cámara Satélites de la OCNE",
   "status": "",
-  "url": "https://ocne.inaem.gob.es/"
+  "url": "https://auditorionacional.inaem.gob.es/es/programacion/ocne-satelite-11-lumina-natalis-maestros-de-capilla"
  },
  {
   "id": "2027-01-27-auditori-cndm-irene-roldan",
@@ -1120,6 +1200,38 @@
   "url": "https://cndm.inaem.gob.es/node/23805"
  },
  {
+  "id": "2027-01-29-auditori-impacta-nadine-sierra",
+  "date": "2027-01-29",
+  "end_date": null,
+  "kind": "concert",
+  "time": "19:30",
+  "venue": "Auditorio Nacional – Sala Sinfónica",
+  "category": "opera",
+  "title": "Impacta: Nadine Sierra",
+  "performers": "Nadine Sierra (soprano); Orchestre de l’Opéra Royal de Versailles; Victor Jacob (conductor)",
+  "programme": "Arias by Donizetti and Mozart",
+  "note": "",
+  "note_es": "",
+  "status": "",
+  "url": "https://auditorionacional.inaem.gob.es/es/programacion/impacta-nadine-sierra"
+ },
+ {
+  "id": "2027-01-30-auditori-excelentia-vivaldi-the-four-seasons",
+  "date": "2027-01-30",
+  "end_date": null,
+  "kind": "concert",
+  "time": "19:30",
+  "venue": "Auditorio Nacional – Sala de Cámara",
+  "category": "orchestral",
+  "title": "Excelentia: Vivaldi, The Four Seasons",
+  "performers": "Délica Chamber Orchestra",
+  "programme": "Vivaldi: RV 157, La Folia, concertos from L’estro armonico, The Four Seasons",
+  "note": "",
+  "note_es": "",
+  "status": "",
+  "url": "https://auditorionacional.inaem.gob.es/es/programacion/excelentia-las-cuatro-estaciones-de-vivaldi-4"
+ },
+ {
   "id": "2027-01-30-teatros-la-herencia",
   "date": "2027-01-30",
   "end_date": "2027-02-06",
@@ -1168,6 +1280,38 @@
   "url": "https://teatrodelazarzuela.inaem.gob.es/es/temporada/ciclo-de-lied-2026-2027/anja-mittermuller"
  },
  {
+  "id": "2027-02-02-auditori-impacta-monteverdi-l-orfeo",
+  "date": "2027-02-02",
+  "end_date": null,
+  "kind": "concert",
+  "time": "19:30",
+  "venue": "Auditorio Nacional – Sala Sinfónica",
+  "category": "opera",
+  "title": "Impacta: Monteverdi, L’Orfeo",
+  "performers": "Cappella Mediterranea; Chœur de Chambre de Namur; Leonardo García-Alarcón (conductor); Valerio Contaldo (Orfeo); Mariana Flores (Euridice)",
+  "programme": "Monteverdi: L’Orfeo",
+  "note": "Semi-staged",
+  "note_es": "Versión semiescenificada",
+  "status": "",
+  "url": "https://auditorionacional.inaem.gob.es/es/programacion/impacta-orfeo-de-monteverdi"
+ },
+ {
+  "id": "2027-02-02-auditori-ocne-festival-schubert-chamber-concert-01",
+  "date": "2027-02-02",
+  "end_date": null,
+  "kind": "concert",
+  "time": "19:30",
+  "venue": "Auditorio Nacional – Sala de Cámara",
+  "category": "chamber",
+  "title": "OCNE Festival Schubert: Chamber Concert 01",
+  "performers": "Alejandra Navarro, Sei Morishima (violins); Alberto Clé (viola); Mireya Peñarroja (cello) · Orquesta Nacional de España",
+  "programme": "Schubert: String Quartets D 87 and D 810 “Death and the Maiden”",
+  "note": "",
+  "note_es": "",
+  "status": "",
+  "url": "https://auditorionacional.inaem.gob.es/es/programacion/ocne-festival-schubert-concierto-de-camara-01"
+ },
+ {
   "id": "2027-02-02-teatro-c-el-cascanueces-the-nutcracker",
   "date": "2027-02-02",
   "end_date": "2027-02-14",
@@ -1182,6 +1326,54 @@
   "note_es": "2–7, 10–14 feb. (sin función el 9) · mar.–jue. 20:00, vie. 18:00, sáb.–dom. 17:00",
   "status": "",
   "url": "https://gruposmedia.com/cartelera/el-cascanueces-ballet-clasico-internacional/"
+ },
+ {
+  "id": "2027-02-03-auditori-impacta-yuja-wang",
+  "date": "2027-02-03",
+  "end_date": null,
+  "kind": "concert",
+  "time": "19:30",
+  "venue": "Auditorio Nacional – Sala Sinfónica",
+  "category": "chamber",
+  "title": "Impacta: Yuja Wang",
+  "performers": "Yuja Wang (piano)",
+  "programme": "Programme to be announced",
+  "note": "Piano recital",
+  "note_es": "Recital de piano",
+  "status": "",
+  "url": "https://auditorionacional.inaem.gob.es/es/programacion/impacta-yuja-wang"
+ },
+ {
+  "id": "2027-02-03-auditori-ocne-festival-schubert-chamber-concert-02",
+  "date": "2027-02-03",
+  "end_date": null,
+  "kind": "concert",
+  "time": "19:30",
+  "venue": "Auditorio Nacional – Sala de Cámara",
+  "category": "chamber",
+  "title": "OCNE Festival Schubert: Chamber Concert 02",
+  "performers": "Álvaro Octavio (flute); Ane Matxain, Laura Salcedo (violins); Irene Val (viola); Javier Martínez Campos (cello); Juan Carlos Garvayo (piano); Silvina Álvarez · Orquesta Nacional de España",
+  "programme": "Schubert: “Arpeggione” Sonata D 821; Introduction and Variations D 802; String Quartet D 804 “Rosamunde”",
+  "note": "",
+  "note_es": "",
+  "status": "",
+  "url": "https://auditorionacional.inaem.gob.es/es/programacion/ocne-festival-schubert-concierto-de-camara-02"
+ },
+ {
+  "id": "2027-02-04-auditori-filarmonia-de-madrid-antologia-de-la-zarzuela",
+  "date": "2027-02-04",
+  "end_date": null,
+  "kind": "concert",
+  "time": "19:30",
+  "venue": "Auditorio Nacional – Sala Sinfónica",
+  "category": "zarzuela",
+  "title": "Filarmonía de Madrid: Antología de la Zarzuela",
+  "performers": "Orquesta, Coro y Ballet Filarmonía; Pascual Osa (artistic director); Quintín Bueno (tenor); Bianca Tognocchi (soprano)",
+  "programme": "Zarzuela anthology: Giménez, Barbieri, Alonso, Falla, Vives, Sorozábal, Chapí, Bretón and more",
+  "note": "Staged zarzuela anthology",
+  "note_es": "Antología escenificada de zarzuela",
+  "status": "",
+  "url": "https://auditorionacional.inaem.gob.es/es/programacion/filarmonia-de-madrid-antologia-de-la-zarzuela-6"
  },
  {
   "id": "2027-02-04-teatro-d-el-anzuelo-de-indias",
@@ -1229,7 +1421,7 @@
   "note": "",
   "note_es": "",
   "status": "",
-  "url": "https://ocne.inaem.gob.es/"
+  "url": "https://auditorionacional.inaem.gob.es/es/programacion/ocne-festival-schubert-01"
  },
  {
   "id": "2027-02-05-auditori-orcam-tiempo-de-camara-3-musica-para-la-",
@@ -1245,7 +1437,7 @@
   "note": "",
   "note_es": "",
   "status": "",
-  "url": "https://auditorionacional.inaem.gob.es/es/programacion"
+  "url": "https://auditorionacional.inaem.gob.es/es/programacion/orcam-tiempo-de-camara-1"
  },
  {
   "id": "2027-02-05-teatro-v-dialogos",
@@ -1277,7 +1469,7 @@
   "note": "",
   "note_es": "",
   "status": "",
-  "url": "https://ocne.inaem.gob.es/"
+  "url": "https://auditorionacional.inaem.gob.es/es/programacion/ocne-festival-schubert-02"
  },
  {
   "id": "2027-02-07-auditori-ibermusica-royal-concertgebouw-orchestra",
@@ -1456,6 +1648,38 @@
   "url": "https://www.teatroreal.es/es/espectaculo/katia-kabanova"
  },
  {
+  "id": "2027-02-14-auditori-camerata-musicalis-falla-chopin-granados-debussy",
+  "date": "2027-02-14",
+  "end_date": null,
+  "kind": "concert",
+  "time": "11:30",
+  "venue": "Auditorio Nacional – Sala de Cámara",
+  "category": "orchestral",
+  "title": "Camerata Musicalis: Falla, Chopin, Granados, Debussy",
+  "performers": "Orquesta Camerata Musicalis; Edgar Martín Jiménez (conductor); Antonio Galera (piano)",
+  "programme": "Falla, Chopin, Granados, Debussy",
+  "note": "“Mucho más que un concierto” series",
+  "note_es": "Ciclo «Mucho más que un concierto»",
+  "status": "",
+  "url": "https://auditorionacional.inaem.gob.es/es/programacion/orquesta-camerata-musicalis-mucho-mas-que-un-concierto-falla-chopin-granados-debussy-antonio-galera"
+ },
+ {
+  "id": "2027-02-14-auditori-upm-america-tradicion-identidad-y-nuevo-mundo",
+  "date": "2027-02-14",
+  "end_date": null,
+  "kind": "concert",
+  "time": "12:00",
+  "venue": "Auditorio Nacional – Sala Sinfónica",
+  "category": "orchestral",
+  "title": "UPM: América – Tradición, identidad y Nuevo Mundo",
+  "performers": "Orquesta Sinfónica UPM; Marcos Enrique Romero Gil (conductor); Susana Gómez Vázquez (piano); Javier Sanz Pascual (bassoon)",
+  "programme": "Ginastera: Estancia · Márquez: Danzón No. 2 · Gershwin: Rhapsody in Blue · Villa-Lobos and more",
+  "note": "",
+  "note_es": "",
+  "status": "",
+  "url": "https://auditorionacional.inaem.gob.es/es/programacion/upm-america-tradicion-identidad-y-nuevo-mundo"
+ },
+ {
   "id": "2027-02-14-auditori-cndm-les-arts-en-madrid-michael-spyres",
   "date": "2027-02-14",
   "end_date": null,
@@ -1501,7 +1725,7 @@
   "note": "",
   "note_es": "",
   "status": "",
-  "url": "https://auditorionacional.inaem.gob.es/es/programacion"
+  "url": "https://auditorionacional.inaem.gob.es/es/programacion/orcam-sinfonico-6-memoria-de-un-mundo"
  },
  {
   "id": "2027-02-16-auditori-cndm-benjamin-alard",
@@ -1566,6 +1790,22 @@
   "note_es": "Liceo de Cámara XXI",
   "status": "",
   "url": "https://cndm.inaem.gob.es/node/23868"
+ },
+ {
+  "id": "2027-02-17-auditori-excelentia-brahms-violin-concerto-dvo-ak-7",
+  "date": "2027-02-17",
+  "end_date": null,
+  "kind": "concert",
+  "time": "19:30",
+  "venue": "Auditorio Nacional – Sala Sinfónica",
+  "category": "orchestral",
+  "title": "Excelentia: Brahms Violin Concerto & Dvořák 7",
+  "performers": "Orquesta Clásica Santa Cecilia; Daniel Raiskin (conductor); Julian Rhee (violin)",
+  "programme": "Mahler: Blumine · Brahms: Violin Concerto · Dvořák: Symphony No. 7",
+  "note": "",
+  "note_es": "",
+  "status": "",
+  "url": "https://auditorionacional.inaem.gob.es/es/programacion/excelentia-violin-brahms-y-sinfonia-dvorak-7"
  },
  {
   "id": "2027-02-17-condeduq-ibermusica-urrestarazu-lenzin",
@@ -1677,7 +1917,7 @@
   "note": "",
   "note_es": "",
   "status": "",
-  "url": "https://ocne.inaem.gob.es/"
+  "url": "https://auditorionacional.inaem.gob.es/es/programacion/ocne-sinfonico-12-4"
  },
  {
   "id": "2027-02-20-auditori-cndm-bach-vermut-lucie-akova",
@@ -1696,6 +1936,22 @@
   "url": "https://cndm.inaem.gob.es/node/23846"
  },
  {
+  "id": "2027-02-20-auditori-excelentia-inmortal-bach",
+  "date": "2027-02-20",
+  "end_date": null,
+  "kind": "concert",
+  "time": "19:30",
+  "venue": "Auditorio Nacional – Sala de Cámara",
+  "category": "orchestral",
+  "title": "Excelentia: Inmortal Bach",
+  "performers": "Délica Chamber Orchestra; Olga Yakushina (violin)",
+  "programme": "J. S. Bach: Violin Concertos BWV 1041, 1042; Suite No. 3; BWV 1056R, 1060 · C. P. E. Bach: Symphony Wq 182/1",
+  "note": "",
+  "note_es": "",
+  "status": "",
+  "url": "https://auditorionacional.inaem.gob.es/es/programacion/excelentia-inmortal-bach-3"
+ },
+ {
   "id": "2027-02-20-auditori-ocne-sinfonico-12",
   "date": "2027-02-20",
   "end_date": null,
@@ -1709,7 +1965,7 @@
   "note": "",
   "note_es": "",
   "status": "",
-  "url": "https://ocne.inaem.gob.es/"
+  "url": "https://auditorionacional.inaem.gob.es/es/programacion/ocne-sinfonico-12-4"
  },
  {
   "id": "2027-02-21-auditori-ocne-sinfonico-12",
@@ -1725,7 +1981,7 @@
   "note": "",
   "note_es": "",
   "status": "",
-  "url": "https://ocne.inaem.gob.es/"
+  "url": "https://auditorionacional.inaem.gob.es/es/programacion/ocne-sinfonico-12-4"
  },
  {
   "id": "2027-02-21-auditori-cndm-universo-beethoven-jerusalem-quarte",
@@ -1742,6 +1998,22 @@
   "note_es": "Universo Beethoven",
   "status": "",
   "url": "https://cndm.inaem.gob.es/node/23778"
+ },
+ {
+  "id": "2027-02-21-auditori-filarmonia-de-madrid-danza-espanola",
+  "date": "2027-02-21",
+  "end_date": null,
+  "kind": "concert",
+  "time": "19:30",
+  "venue": "Auditorio Nacional – Sala Sinfónica",
+  "category": "orchestral",
+  "title": "Filarmonía de Madrid: Danza Española",
+  "performers": "Orquesta y Ballet Filarmonía; Pascual Osa (musical director); José Manuel Buzón (choreography)",
+  "programme": "Ravel: Boléro · Falla and Moreno Torroba: Spanish dances",
+  "note": "With dance",
+  "note_es": "Con ballet",
+  "status": "",
+  "url": "https://auditorionacional.inaem.gob.es/es/programacion/filarmonia-de-madrid-danza-espanola"
  },
  {
   "id": "2027-02-22-museo-re-cndm-cuarteto-diotima-arcangel",
@@ -1773,7 +2045,7 @@
   "note": "OCNE Satélites chamber series",
   "note_es": "Ciclo de cámara Satélites de la OCNE",
   "status": "",
-  "url": "https://ocne.inaem.gob.es/"
+  "url": "https://auditorionacional.inaem.gob.es/es/programacion/ocne-satelite-12-la-historia-del-soldado"
  },
  {
   "id": "2027-02-23-auditori-orcam-pasion-y-extasis",
@@ -1789,7 +2061,7 @@
   "note": "",
   "note_es": "",
   "status": "",
-  "url": "https://auditorionacional.inaem.gob.es/es/programacion"
+  "url": "https://auditorionacional.inaem.gob.es/es/programacion/orcam-sinfonico-7-pasion-y-extasis"
  },
  {
   "id": "2027-02-23-teatro-c-la-bella-durmiente-the-sleeping-beauty",
@@ -1854,6 +2126,22 @@
   "note_es": "",
   "status": "",
   "url": "https://cndm.inaem.gob.es/node/23826"
+ },
+ {
+  "id": "2027-02-25-auditori-hispania-concertalia-boccherini-mozart",
+  "date": "2027-02-25",
+  "end_date": null,
+  "kind": "concert",
+  "time": "19:30",
+  "venue": "Auditorio Nacional – Sala Sinfónica",
+  "category": "orchestral",
+  "title": "Hispania Concertalia: Boccherini & Mozart",
+  "performers": "I Solisti Veneti; Giuliano Carella (conductor); Annemarie Federle (horn); Giuseppe Barutti (cello)",
+  "programme": "Boccherini: Symphonies G 511, “La casa del diavolo”; Cello Concerto G 479 · Mozart: Horn Concertos Nos. 1 & 4",
+  "note": "",
+  "note_es": "",
+  "status": "",
+  "url": "https://auditorionacional.inaem.gob.es/es/programacion/hispania-concertalia-boccherini-mozart"
  },
  {
   "id": "2027-02-25-teatros--don-quijote",
@@ -1933,7 +2221,23 @@
   "note": "",
   "note_es": "",
   "status": "",
-  "url": "https://ocne.inaem.gob.es/"
+  "url": "https://auditorionacional.inaem.gob.es/es/programacion/ocne-sinfonico-13-4"
+ },
+ {
+  "id": "2027-02-27-auditori-uam-musica-por-la-paz-barroco-iberico-e-italiano",
+  "date": "2027-02-27",
+  "end_date": null,
+  "kind": "concert",
+  "time": "12:00",
+  "venue": "Auditorio Nacional – Sala Sinfónica",
+  "category": "orchestral",
+  "title": "UAM Música por la Paz: Barroco ibérico e italiano",
+  "performers": "Pedro Bonet (director & flute); Jacobo Díaz Giráldez (oboe)",
+  "programme": "Marcello: Oboe Concerto · Vivaldi: Piccolo Concerto RV 443 · Corselli: Invitatorio de Difuntos",
+  "note": "",
+  "note_es": "",
+  "status": "",
+  "url": "https://auditorionacional.inaem.gob.es/es/programacion/uam-musica-por-la-paz-barroco-iberico-italiano"
  },
  {
   "id": "2027-02-27-auditori-ocne-sinfonico-13",
@@ -1949,7 +2253,7 @@
   "note": "",
   "note_es": "",
   "status": "",
-  "url": "https://ocne.inaem.gob.es/"
+  "url": "https://auditorionacional.inaem.gob.es/es/programacion/ocne-sinfonico-13-4"
  },
  {
   "id": "2027-02-28-auditori-ocne-sinfonico-13",
@@ -1965,7 +2269,71 @@
   "note": "",
   "note_es": "",
   "status": "",
-  "url": "https://ocne.inaem.gob.es/"
+  "url": "https://auditorionacional.inaem.gob.es/es/programacion/ocne-sinfonico-13-4"
+ },
+ {
+  "id": "2027-02-28-auditori-orquesta-juvenil-europea-de-madrid-mozart-requiem",
+  "date": "2027-02-28",
+  "end_date": null,
+  "kind": "concert",
+  "time": "19:30",
+  "venue": "Auditorio Nacional – Sala Sinfónica",
+  "category": "choral",
+  "title": "Orquesta Juvenil Europea de Madrid: Mozart Requiem",
+  "performers": "Orquesta Juvenil Europea de Madrid (OJEM) & Escuela Coral; Adriana Tanus (conductor)",
+  "programme": "Mozart: Requiem K. 626; overtures",
+  "note": "",
+  "note_es": "",
+  "status": "",
+  "url": "https://auditorionacional.inaem.gob.es/es/programacion/orquesta-juvenil-europea-de-madrid-requiem-oberturas"
+ },
+ {
+  "id": "2027-03-01-auditori-fundacion-scherzo-grigory-sokolov",
+  "date": "2027-03-01",
+  "end_date": null,
+  "kind": "concert",
+  "time": "19:30",
+  "venue": "Auditorio Nacional – Sala Sinfónica",
+  "category": "chamber",
+  "title": "Fundación Scherzo: Grigory Sokolov",
+  "performers": "Grigory Sokolov (piano)",
+  "programme": "Programme to be confirmed",
+  "note": "Piano recital",
+  "note_es": "Recital de piano",
+  "status": "",
+  "url": "https://auditorionacional.inaem.gob.es/es/programacion/fundacion-scherzo-grigory-sokolov-10"
+ },
+ {
+  "id": "2027-03-02-auditori-excelentia-mahler-symphony-no-2-with-orfeon-donost",
+  "date": "2027-03-02",
+  "end_date": null,
+  "kind": "concert",
+  "time": "19:30",
+  "venue": "Auditorio Nacional – Sala Sinfónica",
+  "category": "choral",
+  "title": "Excelentia: Mahler Symphony No. 2 with Orfeón Donostiarra",
+  "performers": "Orquesta Clásica Santa Cecilia; Orfeón Donostiarra; Sebastian Lang-Lessing (conductor)",
+  "programme": "Mahler: Symphony No. 2 “Resurrection”",
+  "note": "",
+  "note_es": "",
+  "status": "",
+  "url": "https://auditorionacional.inaem.gob.es/es/programacion/excelentia-sinfonia-2-de-mahler-con-orfeon-donostiarra"
+ },
+ {
+  "id": "2027-03-03-auditori-la-filarmonica-orquesta-joven-de-colombia-rachmani",
+  "date": "2027-03-03",
+  "end_date": null,
+  "kind": "concert",
+  "time": "19:30",
+  "venue": "Auditorio Nacional – Sala Sinfónica",
+  "category": "orchestral",
+  "title": "La Filarmónica: Orquesta Joven de Colombia – Rachmaninov 2",
+  "performers": "Orquesta Joven de Colombia (Orquesta Filarmónica Joven de Colombia); Andrés Orozco-Estrada (conductor); Nelson Goerner (piano)",
+  "programme": "Buitrago: Cimarrones · Rachmaninov: Piano Concerto No. 2 · Stravinsky: The Firebird (complete)",
+  "note": "",
+  "note_es": "",
+  "status": "",
+  "url": "https://auditorionacional.inaem.gob.es/es/programacion/la-filarmonica-el-pajaro-de-fuego"
  },
  {
   "id": "2027-03-04-auditori-ibermusica-antwerp-symphony-orchestra",
@@ -2013,7 +2381,7 @@
   "note": "",
   "note_es": "",
   "status": "",
-  "url": "https://ocne.inaem.gob.es/"
+  "url": "https://auditorionacional.inaem.gob.es/es/programacion/ocne-sinfonico-14-4"
  },
  {
   "id": "2027-03-05-teatro-d-tinta-y-mujer-el-oro-de-un-siglo",
@@ -2048,6 +2416,22 @@
   "url": "https://www.ibermusica.es/es/concierto/333/ninos-cantores-de-viena"
  },
  {
+  "id": "2027-03-06-auditori-excelentia-vivaldi-paganini",
+  "date": "2027-03-06",
+  "end_date": null,
+  "kind": "concert",
+  "time": "19:30",
+  "venue": "Auditorio Nacional – Sala de Cámara",
+  "category": "orchestral",
+  "title": "Excelentia: Vivaldi & Paganini",
+  "performers": "Délica Chamber Orchestra",
+  "programme": "Vivaldi: L’estro armonico concertos, Four Seasons excerpts · Tartini: Devil’s Trill · Paganini: Caprice No. 24, La campanella, Carnival of Venice",
+  "note": "",
+  "note_es": "",
+  "status": "",
+  "url": "https://auditorionacional.inaem.gob.es/es/programacion/excelentia-vivaldi-paganini-1"
+ },
+ {
   "id": "2027-03-06-auditori-ocne-sinfonico-14",
   "date": "2027-03-06",
   "end_date": null,
@@ -2061,7 +2445,23 @@
   "note": "",
   "note_es": "",
   "status": "",
-  "url": "https://ocne.inaem.gob.es/"
+  "url": "https://auditorionacional.inaem.gob.es/es/programacion/ocne-sinfonico-14-4"
+ },
+ {
+  "id": "2027-03-07-auditori-camerata-musicalis-de-mendelssohn-a-bach",
+  "date": "2027-03-07",
+  "end_date": null,
+  "kind": "concert",
+  "time": "11:30",
+  "venue": "Auditorio Nacional – Sala de Cámara",
+  "category": "orchestral",
+  "title": "Camerata Musicalis: De Mendelssohn a Bach",
+  "performers": "Orquesta Camerata Musicalis; Edgar Martín Jiménez (conductor)",
+  "programme": "Mendelssohn, Bach",
+  "note": "“Mucho más que un concierto” series",
+  "note_es": "Ciclo «Mucho más que un concierto»",
+  "status": "",
+  "url": "https://auditorionacional.inaem.gob.es/es/programacion/orquesta-camerata-musicalis-mucho-mas-que-un-concierto-de-mendelssohn-a-bach"
  },
  {
   "id": "2027-03-07-auditori-ocne-sinfonico-14",
@@ -2077,7 +2477,7 @@
   "note": "",
   "note_es": "",
   "status": "",
-  "url": "https://ocne.inaem.gob.es/"
+  "url": "https://auditorionacional.inaem.gob.es/es/programacion/ocne-sinfonico-14-4"
  },
  {
   "id": "2027-03-08-auditori-cndm-l-arpeggiata-christina-pluhar",
@@ -2109,7 +2509,7 @@
   "note": "OCNE Satélites chamber series",
   "note_es": "Ciclo de cámara Satélites de la OCNE",
   "status": "",
-  "url": "https://ocne.inaem.gob.es/"
+  "url": "https://auditorionacional.inaem.gob.es/es/programacion/ocne-satelite-13-bernard-herrmann-no-solo-cine"
  },
  {
   "id": "2027-03-09-teatro-r-bodas-de-sangre",
@@ -2464,6 +2864,22 @@
   "url": "https://www.teatroespanol.es/el-solitario"
  },
  {
+  "id": "2027-03-19-auditori-excelentia-bach-st-matthew-passion",
+  "date": "2027-03-19",
+  "end_date": null,
+  "kind": "concert",
+  "time": "19:00",
+  "venue": "Auditorio Nacional – Sala Sinfónica",
+  "category": "choral",
+  "title": "Excelentia: Bach, St Matthew Passion",
+  "performers": "Sociedad Coral Excelentia de Madrid; Orquesta Clásica Santa Cecilia; Alexander Znamenskiy (conductor); Jan Petryka (Evangelist); Klemens Sander (Jesus); Tereza Zimková; Lena Belkina; Christoph Filler",
+  "programme": "J. S. Bach: St Matthew Passion BWV 244",
+  "note": "",
+  "note_es": "",
+  "status": "",
+  "url": "https://auditorionacional.inaem.gob.es/es/programacion/excelentia-bach-pasion-segun-san-mateo-1"
+ },
+ {
   "id": "2027-03-19-auditori-cndm-andalucia-flamenca-sandra-carrasco",
   "date": "2027-03-19",
   "end_date": null,
@@ -2509,7 +2925,7 @@
   "note": "Descubre series · with narrator",
   "note_es": "Ciclo Descubre · con narradora",
   "status": "",
-  "url": "https://ocne.inaem.gob.es/"
+  "url": "https://auditorionacional.inaem.gob.es/es/programacion/ocne-descubre-02-2"
  },
  {
   "id": "2027-03-21-auditori-cndm-universo-barroco-bach-st-matthew-pa",
@@ -2576,6 +2992,22 @@
   "url": "https://www.cdcm.madrid/teatroscanal/espectaculo/juan-echanove"
  },
  {
+  "id": "2027-03-30-auditori-excelentia-beethoven-ninth-mozart-coronation-mass",
+  "date": "2027-03-30",
+  "end_date": null,
+  "kind": "concert",
+  "time": "19:30",
+  "venue": "Auditorio Nacional – Sala Sinfónica",
+  "category": "choral",
+  "title": "Excelentia: Beethoven Ninth & Mozart Coronation Mass",
+  "performers": "Sociedad Coral Excelentia de Madrid; Orquesta Clásica Santa Cecilia; Kynan Jones (conductor); Ruth Terán, Olga Syniakova, Eduardo Sandoval, David Cervera",
+  "programme": "Mozart: Mass K. 317 “Coronation” · Beethoven: Symphony No. 9",
+  "note": "",
+  "note_es": "",
+  "status": "",
+  "url": "https://auditorionacional.inaem.gob.es/es/programacion/excelentia-novena-de-beethoven-y-coronacion-mozart"
+ },
+ {
   "id": "2027-03-30-teatro-d-la-lontananza-albeniz",
   "date": "2027-03-30",
   "end_date": null,
@@ -2592,6 +3024,22 @@
   "url": "https://teatrodelazarzuela.inaem.gob.es/es/temporada/conciertos-2026-2027"
  },
  {
+  "id": "2027-03-31-auditori-impacta-beethoven-ninth-symphony",
+  "date": "2027-03-31",
+  "end_date": null,
+  "kind": "concert",
+  "time": "19:30",
+  "venue": "Auditorio Nacional – Sala Sinfónica",
+  "category": "choral",
+  "title": "Impacta: Beethoven Ninth Symphony",
+  "performers": "Pygmalion (choir & orchestra); Raphaël Pichon (conductor)",
+  "programme": "Beethoven: Symphony No. 9 “Choral”",
+  "note": "",
+  "note_es": "",
+  "status": "",
+  "url": "https://auditorionacional.inaem.gob.es/es/programacion/impacta-novena-sinfonia-de-beethoven"
+ },
+ {
   "id": "2027-03-31-teatro-r-la-gioconda",
   "date": "2027-03-31",
   "end_date": "2027-04-03",
@@ -2606,5 +3054,21 @@
   "note_es": "Versión de concierto · 31 mar., 3 abr. · 19:30",
   "status": "",
   "url": "https://www.teatroreal.es/en/show/gioconda"
+ },
+ {
+  "id": "2027-04-01-auditori-excelentia-mozart-the-magic-flute",
+  "date": "2027-04-01",
+  "end_date": null,
+  "kind": "concert",
+  "time": "19:30",
+  "venue": "Auditorio Nacional – Sala Sinfónica",
+  "category": "opera",
+  "title": "Excelentia: Mozart, The Magic Flute",
+  "performers": "Orquesta Clásica Santa Cecilia; Yewon Han (Queen of the Night); Francesco Castoro (Tamino); Igor Voievodin (Papageno); Ruth Terán (Pamina); David Cervera (Sarastro)",
+  "programme": "Mozart: Die Zauberflöte",
+  "note": "",
+  "note_es": "",
+  "status": "",
+  "url": "https://auditorionacional.inaem.gob.es/es/programacion/excelentia-la-flauta-magica-de-mozart"
  }
 ]
