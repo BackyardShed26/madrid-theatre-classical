@@ -112,22 +112,6 @@
   "url": "https://dramatico.inaem.gob.es/en/centro-dramatico-nacional-presenta-temporada-desde-el-drama-al-futuro/"
  },
  {
-  "id": "2027-01-01-teatro-r-concierto-de-ano-nuevo",
-  "date": "2027-01-01",
-  "end_date": null,
-  "kind": "concert",
-  "time": "20:30",
-  "venue": "Teatro Real",
-  "category": "orchestral",
-  "title": "Concierto de Año Nuevo",
-  "performers": "",
-  "programme": "",
-  "note": "",
-  "note_es": "",
-  "status": "",
-  "url": "https://www.teatroreal.es/es/espectaculo/concierto-ano-nuevo-5"
- },
- {
   "id": "2027-01-02-auditori-hispania-concertalia-vienna-new-year-concert-in-ma",
   "date": "2027-01-02",
   "end_date": null,
